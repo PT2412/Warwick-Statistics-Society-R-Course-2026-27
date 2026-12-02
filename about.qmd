@@ -5,7 +5,6 @@ format:
     fig-width: 12
     fig-height: 6
     code-fold: show
-    code-tools: true
     code-block-bg: true
     code-block-border-left: "#31BAE9"
     toc: true
