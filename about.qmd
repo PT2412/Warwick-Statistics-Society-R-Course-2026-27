@@ -291,12 +291,14 @@ output: pdf_document
 ---
 ```
 
-````r
-```{r}
+An R code chunk could contain:
+
+```r
 x <- rnorm(100)
 mean(x)
 ```
-````
+
+In an `.Rmd` file, place this code between an opening R chunk marker and a closing line of three backticks.
 
 Use **Visual** to edit in a word-processor-style view, or **Source** to view and edit the raw Markdown. In RStudio:
 
@@ -331,11 +333,7 @@ When you knit, R runs the whole document in a fresh session. Objects typed into 
 
 # Cheatsheets
 
-These PDF cheatsheets provide quick reference for RStudio and R Markdown:
+Open or download these PDF cheatsheets for quick reference:
 
 - [RStudio Cheat Sheet](Cheatsheets/R%20Studio%20Cheat%20Sheet.pdf)
 - [R Markdown Cheat Sheet](Cheatsheets/RMarkdown.pdf)
-
-![](Cheatsheets/R%20Studio%20Cheat%20Sheet.pdf){fig-alt="RStudio cheat sheet" width="90%" height="500"}
-
-![](Cheatsheets/RMarkdown.pdf){fig-alt="R Markdown cheat sheet" width="90%" height="500"}
