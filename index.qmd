@@ -52,7 +52,7 @@ On the left, it is possible to jump to the relevant page. These are grouped by s
 
 :::
 
-On the right, there is a table of contents for each page. On the top, I have pulled out crucial tabs that cover downloading R, some quick references guides and the databases used.  
+On the right, there is a table of contents for each page. On the top, I have pulled out the crucial tabs for downloading R, quick reference guides and the datasets used.
 
 # Structure of a page
 

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Using R – Warwick Statistics Society R Course 2026-2027</title>
+<title>Downloading R – Warwick Statistics Society R Course 2026-2027</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -309,7 +309,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
-<span class="menu-text">Using R</span></a>
+<span class="menu-text">Downloading R</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./cheatsheets.html"> 
@@ -332,7 +332,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Using R</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Downloading R</li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -682,7 +682,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Bayesian Statistics/posterior.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Bayes’ Theorem and the Posterior</span></a>
+ <span class="menu-text">Bayes' Theorem and the Posterior</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -980,13 +980,36 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#accessing-r" id="toc-accessing-r" class="nav-link active" data-scroll-target="#accessing-r">Accessing R</a>
+  <li><a href="#before-you-start" id="toc-before-you-start" class="nav-link active" data-scroll-target="#before-you-start">Before you start</a></li>
+  <li><a href="#windows-installation" id="toc-windows-installation" class="nav-link" data-scroll-target="#windows-installation">Windows installation</a>
   <ul class="collapse">
-  <li><a href="#how-to-use-this-course" id="toc-how-to-use-this-course" class="nav-link" data-scroll-target="#how-to-use-this-course">How to use this course</a></li>
-  <li><a href="#navigation-tips" id="toc-navigation-tips" class="nav-link" data-scroll-target="#navigation-tips">Navigation tips</a></li>
+  <li><a href="#install-r" id="toc-install-r" class="nav-link" data-scroll-target="#install-r">Install R</a></li>
+  <li><a href="#install-rstudio" id="toc-install-rstudio" class="nav-link" data-scroll-target="#install-rstudio">Install RStudio</a></li>
   </ul></li>
-  <li><a href="#creating-a-new-document" id="toc-creating-a-new-document" class="nav-link" data-scroll-target="#creating-a-new-document">Creating a new document</a></li>
-  <li><a href="#r-studio-and-r-markdown" id="toc-r-studio-and-r-markdown" class="nav-link" data-scroll-target="#r-studio-and-r-markdown">R Studio and R Markdown</a></li>
+  <li><a href="#macos-installation" id="toc-macos-installation" class="nav-link" data-scroll-target="#macos-installation">macOS installation</a>
+  <ul class="collapse">
+  <li><a href="#install-r-1" id="toc-install-r-1" class="nav-link" data-scroll-target="#install-r-1">Install R</a></li>
+  <li><a href="#install-rstudio-1" id="toc-install-rstudio-1" class="nav-link" data-scroll-target="#install-rstudio-1">Install RStudio</a></li>
+  </ul></li>
+  <li><a href="#linking-r-and-rstudio" id="toc-linking-r-and-rstudio" class="nav-link" data-scroll-target="#linking-r-and-rstudio">Linking R and RStudio</a>
+  <ul class="collapse">
+  <li><a href="#windows" id="toc-windows" class="nav-link" data-scroll-target="#windows">Windows</a></li>
+  <li><a href="#macos" id="toc-macos" class="nav-link" data-scroll-target="#macos">macOS</a></li>
+  </ul></li>
+  <li><a href="#finding-your-way-around-rstudio" id="toc-finding-your-way-around-rstudio" class="nav-link" data-scroll-target="#finding-your-way-around-rstudio">Finding your way around RStudio</a></li>
+  <li><a href="#check-that-everything-works" id="toc-check-that-everything-works" class="nav-link" data-scroll-target="#check-that-everything-works">Check that everything works</a></li>
+  <li><a href="#installing-r-packages" id="toc-installing-r-packages" class="nav-link" data-scroll-target="#installing-r-packages">Installing R packages</a>
+  <ul class="collapse">
+  <li><a href="#common-packages" id="toc-common-packages" class="nav-link" data-scroll-target="#common-packages">Common packages</a></li>
+  <li><a href="#package-libraries-and-r-updates" id="toc-package-libraries-and-r-updates" class="nav-link" data-scroll-target="#package-libraries-and-r-updates">Package libraries and R updates</a></li>
+  </ul></li>
+  <li><a href="#r-markdown-and-pdf-knitting" id="toc-r-markdown-and-pdf-knitting" class="nav-link" data-scroll-target="#r-markdown-and-pdf-knitting">R Markdown and PDF knitting</a>
+  <ul class="collapse">
+  <li><a href="#install-rmarkdown-and-tinytex" id="toc-install-rmarkdown-and-tinytex" class="nav-link" data-scroll-target="#install-rmarkdown-and-tinytex">Install rmarkdown and TinyTeX</a></li>
+  <li><a href="#create-and-knit-your-first-r-markdown-file" id="toc-create-and-knit-your-first-r-markdown-file" class="nav-link" data-scroll-target="#create-and-knit-your-first-r-markdown-file">Create and knit your first R Markdown file</a></li>
+  </ul></li>
+  <li><a href="#troubleshooting" id="toc-troubleshooting" class="nav-link" data-scroll-target="#troubleshooting">Troubleshooting</a></li>
+  <li><a href="#cheatsheets" id="toc-cheatsheets" class="nav-link" data-scroll-target="#cheatsheets">Cheatsheets</a></li>
   </ul>
 </nav>
     </div>
@@ -996,7 +1019,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title">Using R</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<div class="quarto-title-block"><div><h1 class="title">Downloading R</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
 </div>
 
 
@@ -1013,42 +1036,979 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="accessing-r" class="level1">
-<h1>Accessing R</h1>
-<p>Please ensure that you have access to R. This can be a local version on your computer (<a href="https://anorien.csc.warwick.ac.uk/CRAN/">Warwick download link</a>) or <a href="https://noteable.edina.ac.uk">online</a>.</p>
-<p>If you have a local version, it is also worth downloading an IDE (integrated development environment). I personally use <a href="https://posit.co/download/rstudio-desktop/">RStudio</a>.</p>
-<p>Whether you use R locally or in a browser-based environment, the most important thing is that you can run code, inspect the results, and save your work. This course is designed so the examples will work in both a simple R script and in a Quarto document.</p>
-<section id="how-to-use-this-course" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-use-this-course">How to use this course</h2>
-<p>Each section is written as a mix of:</p>
+<section id="before-you-start" class="level1">
+<h1>Before you start</h1>
+<p>This guide explains how to set up R and RStudio on Windows or macOS for ST117 and the rest of this course.</p>
+<p>You need to install three things, in this order:</p>
+<ol type="1">
+<li><strong>R</strong> - the programming language itself. You will rarely open R directly.</li>
+<li><strong>RStudio</strong> - the app you use to write code, run R, view plots and edit R Markdown files.</li>
+<li><strong>TinyTeX</strong> - a small LaTeX installation that lets RStudio knit R Markdown (<code>.Rmd</code>) files to PDF. TinyTeX is installed from inside RStudio.</li>
+</ol>
+<p>Install R first, then RStudio. RStudio will usually find R automatically.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Which computer do I have?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Which computer do I have?
+</div>
+</div>
+<div class="callout-body-container callout-body">
 <ul>
-<li>short explanations of the key ideas,</li>
-<li>concrete code examples you can run,</li>
-<li>practical checks to test your understanding.</li>
+<li><strong>Windows:</strong> open <strong>Settings → System → About</strong>. Check whether the system type is x64-based or ARM-based.</li>
+<li><strong>Mac:</strong> open the Apple menu and choose <strong>About This Mac</strong>. Apple M1/M2/M3 etc. is Apple silicon; Intel is an Intel Mac. Also note the macOS version.</li>
 </ul>
-<p>Start by reading the introductory pages, then run the examples yourself. When a page includes a “Check your understanding” exercise, try solving it before opening the answer.</p>
-<p>The course is deliberately written for two readers at once. If you are <strong>finding it hard</strong>, stick to the core explanation and the code examples — you do not need to absorb every detail on the first pass. If you <strong>already know the basics and want more</strong>, watch for the green <strong>“Going further” boxes</strong>, which point to cooler packages, neater techniques and deeper ideas you can safely explore (or skip). See the <a href="./index.html">Welcome page</a> for a fuller description of how to read the course at your own level.</p>
+</div>
+</div>
+<p>You can instead use <a href="https://posit.cloud">Posit Cloud</a> in a web browser. This is useful if you only have a Chromebook or tablet. The free plan has a monthly usage limit, but it is sufficient for getting started.</p>
 </section>
-<section id="navigation-tips" class="level2">
-<h2 class="anchored" data-anchor-id="navigation-tips">Navigation tips</h2>
-<p>The course is organised by topic rather than by difficulty. If you are new to R, follow the <strong>Introduction to R</strong> section first. If you already know the basics, you can move directly to the <strong>Theory of Programming</strong>, <strong>Mathematics to R</strong>, <strong>Linear modelling</strong>, <strong>Exploratory data analysis</strong>, <strong>Data Visualisation</strong>, or <strong>Report Writing</strong> sections.</p>
+<section id="windows-installation" class="level1">
+<h1>Windows installation</h1>
+<section id="install-r" class="level2">
+<h2 class="anchored" data-anchor-id="install-r">Install R</h2>
+<ol type="1">
+<li>Go to the <a href="https://cran.r-project.org/index.html">CRAN R project download page</a>.</li>
+<li>Select <strong>Download R for Windows</strong>.</li>
+<li>Select <strong>base</strong>.</li>
+<li>Download the latest Windows R installer.</li>
+<li>Run the downloaded <code>.exe</code> file and accept the default options.</li>
+</ol>
+<p>Keep the default installation location, such as <code>C:\Program Files\R\R-4.6.2</code>, and leave the Registry entries ticked. RStudio uses these entries to find R.</p>
+<p>You do not need to create a desktop shortcut because R is normally used through RStudio.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/cran-download-windows.png" class="img-fluid figure-img" style="width:85.0%" alt="CRAN home page showing the Download R for Windows link"></p>
+<figcaption>On the CRAN home page, select Download R for Windows.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/cran-windows-base.png" class="img-fluid figure-img" style="width:85.0%" alt="The R for Windows subdirectories, with base highlighted"></p>
+<figcaption>Select base when installing R for the first time.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/cran-windows-installer.png" class="img-fluid figure-img" style="width:85.0%" alt="CRAN page for the latest R installer on Windows"></p>
+<figcaption>Download the latest R installer for Windows.</figcaption>
+</figure>
+</div>
+</section>
+<section id="install-rstudio" class="level2">
+<h2 class="anchored" data-anchor-id="install-rstudio">Install RStudio</h2>
+<ol type="1">
+<li>Go to the <a href="https://posit.co/download/rstudio-desktop/">Posit RStudio download page</a>.</li>
+<li>Download the Windows <code>.exe</code> installer.</li>
+<li>Run the installer and accept the installation location, or choose a location you prefer.</li>
+<li>Search for RStudio in the Start menu. Right-click it and choose <strong>Pin to taskbar</strong> or <strong>Pin to Start</strong> if you want a shortcut.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/rstudio-download-windows.png" class="img-fluid figure-img" style="width:85.0%" alt="RStudio download page with the Windows installer selected"></p>
+<figcaption>Download the Windows installer from the RStudio Desktop download page.</figcaption>
+</figure>
+</div>
+<div class="callout callout-style-default callout-important callout-titled" title="Windows on ARM">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Windows on ARM
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Windows laptops with Snapdragon or another ARM processor should use the normal x64 R installer and the normal RStudio <code>.exe</code>. RStudio runs on ARM through Windows 11 emulation and should be paired with x64 R, not CRAN’s experimental ARM build.</p>
+<p>R no longer supports 32-bit Windows. The current RStudio release requires Windows 11.</p>
+</div>
+</div>
 </section>
 </section>
-<section id="creating-a-new-document" class="level1">
-<h1>Creating a new document</h1>
-<p>There are many possible files that you can create in R. The simplest is to create an R script. This allows you to write code, run code and produce output. You can also annotate your code through comments by writing <code>#</code> and then adding any relevant text.</p>
-<p>Alternatively, you can create an R Markdown file. This combines chunks of R code with normal text. Thus, you can create lovely reports that blend code output (e.g.&nbsp;figures and tables) with analysis. There is a detailed <a href="https://quarto.org/docs/get-started/">Quarto</a> getting-started guide on how to use these documents.</p>
+<section id="macos-installation" class="level1">
+<h1>macOS installation</h1>
+<section id="install-r-1" class="level2">
+<h2 class="anchored" data-anchor-id="install-r-1">Install R</h2>
+<ol type="1">
+<li>Go to the <a href="https://cran.r-project.org/index.html">CRAN R project download page</a>.</li>
+<li>Select <strong>Download R for macOS</strong>.</li>
+<li>Under <strong>Latest release</strong>, download the installer that matches your Mac:</li>
+</ol>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Your Mac</th>
+<th>File to download</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apple silicon (M1, M2, M3 or later)</td>
+<td><code>R-...-arm64.pkg</code></td>
+</tr>
+<tr class="even">
+<td>Intel</td>
+<td><code>R-...-x86_64.pkg</code></td>
+</tr>
+</tbody>
+</table>
+<p>Open the <code>.pkg</code> file and click through <strong>Continue → Agree → Install</strong>. Enter your Mac password when prompted. If macOS asks to access your Downloads folder, click <strong>Allow</strong>.</p>
+<p>You do not need XQuartz or the Xcode command line tools for this course.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/cran-macos-download.png" class="img-fluid figure-img" style="width:85.0%" alt="CRAN macOS download page showing Apple silicon and Intel installers"></p>
+<figcaption>On the CRAN macOS page, choose the arm64 installer for Apple silicon or the x86_64 installer for Intel Macs.</figcaption>
+</figure>
+</div>
 </section>
-<section id="r-studio-and-r-markdown" class="level1">
-<h1>R Studio and R Markdown</h1>
-<p>The following are two cheatsheets produced by R Studio on using their software.</p>
-<p>(If the files are not loading, there also available on the GitHub under the <code>Cheatsheets</code> folder <a href="https://github.com/PT2412/Warwick-Statistics-Society-R-Course-2026-27">link</a>.)</p>
-<p><embed src="Cheatsheets/R Studio Cheat Sheet.pdf" style="width:90.0%" alt="R studio sheet, A4." height="500"></p>
-<p><embed src="Cheatsheets/RMarkdown.pdf" style="width:90.0%" alt="R Markdown sheet, A4." height="500"></p>
+<section id="install-rstudio-1" class="level2">
+<h2 class="anchored" data-anchor-id="install-rstudio-1">Install RStudio</h2>
+<ol type="1">
+<li>Go to the <a href="https://posit.co/download/rstudio-desktop/">Posit RStudio download page</a>.</li>
+<li>Download the macOS <code>.dmg</code> installer. The Universal version works on Apple silicon and Intel Macs.</li>
+<li>Open the <code>.dmg</code>.</li>
+<li>Drag the RStudio icon into the Applications folder.</li>
+<li>Eject the RStudio disk image.</li>
+<li>Open RStudio from Applications.</li>
+</ol>
+<p>The first time macOS may ask whether you are sure about opening an app downloaded from the internet. Select <strong>Open</strong>. To keep RStudio handy, right-click its Dock icon and choose <strong>Options → Keep in Dock</strong>.</p>
+<p>The macOS Universal RStudio release works on both Apple silicon and Intel Macs.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/rstudio-download-macos.png" class="img-fluid figure-img" style="width:85.0%" alt="RStudio download page with the macOS Universal release selected"></p>
+<figcaption>Download the Universal macOS RStudio release.</figcaption>
+</figure>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled" title="Do not run RStudio from the disk image">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Do not run RStudio from the disk image
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Always drag RStudio into Applications and open it there. If you skip this step, RStudio may appear to work until the disk image is ejected.</p>
+</div>
+</div>
+<p>Older Macs may not meet the macOS requirement of the current RStudio release. Download a compatible older release from <a href="https://docs.posit.co/previous-versions/rstudio/">Posit’s previous releases page</a>.</p>
+</section>
+</section>
+<section id="linking-r-and-rstudio" class="level1">
+<h1>Linking R and RStudio</h1>
+<p>Open RStudio after installing R. The <strong>Console</strong> pane should display a startup message containing the R version, such as:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>R version <span class="dv">4</span>.<span class="fl">6.2</span> (<span class="dv">2026-10-29</span>) <span class="sc">--</span> <span class="st">"Diversified Portfolio"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>If RStudio finds R, no further linking is needed.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/rstudio-first-launch.png" class="img-fluid figure-img" style="width:85.0%" alt="RStudio Console after successfully starting R"></p>
+<figcaption>After RStudio opens successfully, the Console displays the installed R version.</figcaption>
+</figure>
+</div>
+<section id="windows" class="level2">
+<h2 class="anchored" data-anchor-id="windows">Windows</h2>
+<p>If RStudio asks you to choose an R installation:</p>
+<ul>
+<li>Select the R version you installed.</li>
+<li>Or browse to <code>C:\Program Files\R\R-4.6.2</code>.</li>
+</ul>
+<p>To change the R version later, go to <strong>Tools → Global Options → General → Basic</strong>, click <strong>Change</strong> next to R version, choose R and reopen RStudio. You can also hold <strong>Ctrl</strong> while opening RStudio to show the chooser.</p>
+</section>
+<section id="macos" class="level2">
+<h2 class="anchored" data-anchor-id="macos">macOS</h2>
+<p>RStudio uses the R installed in the standard location on macOS. It has no R version chooser. If RStudio cannot find R, rerun the R <code>.pkg</code> installer, then quit RStudio completely with <strong>Cmd+Q</strong> and reopen it.</p>
+</section>
+</section>
+<section id="finding-your-way-around-rstudio" class="level1">
+<h1>Finding your way around RStudio</h1>
+<p>RStudio is divided into four main panes:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pane</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Source</strong></td>
+<td>Writing and saving <code>.R</code> scripts and <code>.Rmd</code> R Markdown files</td>
+</tr>
+<tr class="even">
+<td><strong>Console</strong></td>
+<td>Running R commands and viewing their immediate results</td>
+</tr>
+<tr class="odd">
+<td><strong>Environment</strong></td>
+<td>Viewing datasets, variables and models in the current R session</td>
+</tr>
+<tr class="even">
+<td><strong>Files / Plots / Packages / Help</strong></td>
+<td>Browsing files, viewing plots, managing packages and reading documentation</td>
+</tr>
+</tbody>
+</table>
+<p>The Source pane appears when you open or create a file. Until then, the Console may fill the left side of RStudio.</p>
+<p>Useful console commands include:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>R.version.string   <span class="co"># print the R version</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>?mean              <span class="co"># open the help page for mean()</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>You can change RStudio’s theme and font size in <strong>Tools → Global Options → Appearance</strong>. <strong>Pane Layout</strong> lets you rearrange the panes. The small square icons at the top-right of each pane minimise or maximise it.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/rstudio-four-panes.png" class="img-fluid figure-img" style="width:85.0%" alt="RStudio interface showing the four main panes"></p>
+<figcaption>RStudio’s four main panes: Source, Console, Environment and Files/Plots/Packages/Help.</figcaption>
+</figure>
+</div>
+</section>
+<section id="check-that-everything-works" class="level1">
+<h1>Check that everything works</h1>
+<p>Create an R script with <strong>File → New File → R Script</strong>. Copy these lines into it and press <strong>Ctrl+Enter</strong> on Windows or <strong>Cmd+Return</strong> on macOS to run one line at a time:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>R.version.string</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="dv">100</span>)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(x)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"ggplot2"</span>)</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li>The first line prints the R version.</li>
+<li>The second creates 100 random values.</li>
+<li>The third creates a histogram in the Plots pane.</li>
+<li>The fourth installs the <code>ggplot2</code> package.</li>
+<li>The fifth loads it without an error.</li>
+</ul>
+<p>For a clean RStudio session, go to <strong>Tools → Global Options → General → Basic</strong> and:</p>
+<ul>
+<li>Untick <strong>Restore .RData into workspace at startup</strong>.</li>
+<li>Set <strong>Save workspace to .RData on exit</strong> to <strong>Never</strong>.</li>
+</ul>
+</section>
+<section id="installing-r-packages" class="level1">
+<h1>Installing R packages</h1>
+<p>Packages add functions to R. Install a package once with <code>install.packages()</code> and load it with <code>library()</code> whenever you start a session or at the top of every R Markdown document:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"tidyverse"</span>)  <span class="co"># once per computer</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)             <span class="co"># in each R session or R Markdown document</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>You can also install packages using the <strong>Packages</strong> pane.</p>
+<section id="common-packages" class="level2">
+<h2 class="anchored" data-anchor-id="common-packages">Common packages</h2>
+<p>Install the main packages used in this course with:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"tidyverse"</span>, <span class="st">"kableExtra"</span>, <span class="st">"patchwork"</span>, <span class="st">"car"</span>, <span class="st">"GGally"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Package</th>
+<th>What it is used for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>tidyverse</code></td>
+<td>Data manipulation and plotting with packages including <code>dplyr</code>, <code>tidyr</code>, <code>readr</code> and <code>ggplot2</code></td>
+</tr>
+<tr class="even">
+<td><code>kableExtra</code></td>
+<td>Well-formatted tables in R Markdown</td>
+</tr>
+<tr class="odd">
+<td><code>patchwork</code></td>
+<td>Combining several <code>ggplot2</code> plots</td>
+</tr>
+<tr class="even">
+<td><code>car</code></td>
+<td>Regression tools such as <code>vif()</code>, <code>Anova()</code> and <code>qqPlot()</code></td>
+</tr>
+<tr class="odd">
+<td><code>GGally</code></td>
+<td>Scatterplot matrices with <code>ggpairs()</code></td>
+</tr>
+</tbody>
+</table>
+<p>Some packages are included with R and only need loading. Examples include <code>MASS</code> and <code>stats</code>. The <code>stats</code> package, which provides <code>lm()</code>, <code>t.test()</code> and other functions, is loaded automatically.</p>
+</section>
+<section id="package-libraries-and-r-updates" class="level2">
+<h2 class="anchored" data-anchor-id="package-libraries-and-r-updates">Package libraries and R updates</h2>
+<p>Run <code>.libPaths()</code> to see where R stores your packages. Installed packages remain after closing RStudio or restarting the computer.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>What you update</th>
+<th>What happens to packages</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RStudio</td>
+<td>Packages remain; they belong to R, not RStudio</td>
+</tr>
+<tr class="even">
+<td>R within the same minor series, such as 4.6.1 to 4.6.2</td>
+<td>Packages remain</td>
+</tr>
+<tr class="odd">
+<td>R to a new minor version, such as 4.5 to 4.6</td>
+<td>Reinstall the packages; the new R starts with an empty library</td>
+</tr>
+</tbody>
+</table>
+<p>After a minor R update, run the installation command again. You can also reinstall packages from an existing library using the old library path:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>old <span class="ot">&lt;-</span> <span class="st">"C:/Users/&lt;you&gt;/AppData/Local/R/win-library/4.5"</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rownames</span>(<span class="fu">installed.packages</span>(<span class="at">lib.loc =</span> old, <span class="at">priority =</span> <span class="st">"NA"</span>))</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Replace <code>4.5</code> with the old R version and <code>&lt;you&gt;</code> with your Windows username. On macOS, use the matching package library under <code>/Library/Frameworks/R.framework/Versions/</code>.</p>
+</section>
+</section>
+<section id="r-markdown-and-pdf-knitting" class="level1">
+<h1>R Markdown and PDF knitting</h1>
+<p>R Markdown (<code>.Rmd</code>) combines written text, R code and code output in one document. Knitting a document converts it to PDF, HTML or Word.</p>
+<section id="install-rmarkdown-and-tinytex" class="level2">
+<h2 class="anchored" data-anchor-id="install-rmarkdown-and-tinytex">Install rmarkdown and TinyTeX</h2>
+<p>Run these lines in the RStudio Console:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"rmarkdown"</span>, <span class="st">"tinytex"</span>))</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>tinytex<span class="sc">::</span><span class="fu">install_tinytex</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>TinyTeX installation takes several minutes and prints extensive output. Once the <code>&gt;</code> prompt returns, close RStudio completely and reopen it. Then check the installation:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>tinytex<span class="sc">::</span><span class="fu">is_tinytex</span>()</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="co"># [1] TRUE</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/tinytex-is-tinytex.png" class="img-fluid figure-img" style="width:85.0%" alt="RStudio Console showing tinytex is_tinytex returns TRUE"></p>
+<figcaption>A successful check prints TRUE in the RStudio Console.</figcaption>
+</figure>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="Windows and macOS differences">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Windows and macOS differences
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Windows:</strong> TinyTeX is installed in the current user’s folder, so administrator access is not normally required.</li>
+<li><strong>macOS:</strong> TinyTeX is installed in <code>~/Library/TinyTeX</code>. macOS may ask for your password while setting it up. Knitting will still work if you decline that prompt.</li>
+<li><strong>Existing LaTeX installation:</strong> if you already use MiKTeX on Windows or MacTeX on macOS, you do not need TinyTeX. <code>install_tinytex()</code> will detect it and ask before proceeding.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="create-and-knit-your-first-r-markdown-file" class="level2">
+<h2 class="anchored" data-anchor-id="create-and-knit-your-first-r-markdown-file">Create and knit your first R Markdown file</h2>
+<ol type="1">
+<li>Choose <strong>File → New File → R Markdown</strong>.</li>
+<li>Enter a title and author name.</li>
+<li>Select <strong>PDF</strong> as the output format and click <strong>OK</strong>.</li>
+<li>Save the new <code>.Rmd</code> file in a new project or working folder.</li>
+<li>Click <strong>Knit</strong>, or press <strong>Ctrl+Shift+K</strong> on Windows or <strong>Cmd+Shift+K</strong> on macOS.</li>
+</ol>
+<p>The first knit may take longer because TinyTeX downloads LaTeX packages as they are needed. Keep an internet connection until it finishes. The PDF will be saved beside the <code>.Rmd</code> file.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/rstudio-new-rmarkdown.png" class="img-fluid figure-img" style="width:70.0%" alt="RStudio File menu showing R Markdown selected"></p>
+<figcaption>Create a new R Markdown document from the RStudio File menu.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/rmarkdown-pdf-dialog.png" class="img-fluid figure-img" style="width:70.0%" alt="RStudio New R Markdown dialog with PDF selected"></p>
+<figcaption>Select Document and PDF, then enter the title and author name.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/rstudio-knit-button.png" class="img-fluid figure-img" style="width:85.0%" alt="RStudio editor toolbar with the Knit button highlighted"></p>
+<figcaption>Use the Knit button to render the R Markdown document to PDF.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/rmarkdown-knitted-output.png" class="img-fluid figure-img" style="width:85.0%" alt="Example two-page knitted R Markdown PDF with text and a plot"></p>
+<figcaption>The knitted PDF contains the report text and output from the R code.</figcaption>
+</figure>
+</div>
+<p>An R Markdown document contains:</p>
+<ol type="1">
+<li>A YAML header between <code>---</code> lines.</li>
+<li>Markdown text for headings and paragraphs.</li>
+<li>R code chunks that run when the document is knitted.</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"My first report"</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="fu">author</span><span class="kw">:</span><span class="at"> </span><span class="st">"Your Name"</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="fu">output</span><span class="kw">:</span><span class="at"> pdf_document</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="sc">:::</span> {.cell}</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="st">````</span>{.cell<span class="sc">-</span>code}</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="st">```</span><span class="at">{r}</span></span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a><span class="at">x &lt;- rnorm(100)</span></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="at">mean(x)</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.02141351</code></pre>
+</div>
+<p>:::</p>
+<pre><code>
+Use **Visual** to edit in a word-processor-style view, or **Source** to view and edit the raw Markdown. In RStudio:
+
+| Action | Windows | macOS |
+|---|---|---|
+| Knit document | Ctrl+Shift+K | Cmd+Shift+K |
+| Insert a code chunk | Ctrl+Alt+I | Cmd+Option+I |
+| Run current chunk | Ctrl+Shift+Enter | Cmd+Shift+Return |
+| Run current line | Ctrl+Enter | Cmd+Return |
+
+If someone gives you an R Markdown file, open it with **File → Open File**, or press **Ctrl+O** on Windows or **Cmd+O** on macOS. Double-clicking an `.Rmd` may open it in another application. To make RStudio the default:
+
+- **Windows:** right-click the file, choose **Open with → Choose another app**, select RStudio and choose **Always**.
+- **macOS:** right-click the file, choose **Get Info**, set **Open with** to RStudio and click **Change All**.
+
+::: {.callout-important title="Knitting starts from scratch"}
+When you knit, R runs the whole document in a fresh session. Objects typed into the Console are not available in it. Everything the document uses — loaded data, variables and loaded packages — must be created or loaded in code inside the `.Rmd`.
+:::
+
+# Troubleshooting
+
+- **Mac installer refuses to run:** you may have downloaded R for the wrong Mac architecture or your macOS is too old. Check your chip and macOS version, then download the matching installer.
+- **macOS blocks RStudio:** open **System Settings → Privacy &amp; Security**, scroll down and click **Open Anyway**.
+- **Package installation asks whether to compile from source:** enter `no`. Prebuilt packages are usually easier and work better for course use.
+- **Windows asks to use a personal library:** answer **Yes**. Packages can then be saved in your user folder.
+- **Rtools warning on Windows:** Rtools is only needed to build source packages, so it can be ignored for these instructions.
+- **A package disappears after updating R:** move to a new minor R version and reinstall your packages.
+- **Knitting reports “No LaTeX installation detected”:** run the TinyTeX installation steps again, then fully close and reopen RStudio.
+- **Knitting reports a missing `.sty` file:** update TinyTeX with `tinytex::tlmgr_update()` and knit again. If the problem remains, run `tinytex::reinstall_tinytex()`.
+- **TinyTeX reports “Remote repository is newer than local”:** reinstall it with `tinytex::reinstall_tinytex()`.
+- **Knitting stops with “Quitting from lines ...”:** inspect the code chunk at those lines. The most common cause is an object that only exists in the Console rather than in a chunk.
+
+# Cheatsheets
+
+These PDF cheatsheets provide quick reference for RStudio and R Markdown:
+
+- [RStudio Cheat Sheet](Cheatsheets/R%20Studio%20Cheat%20Sheet.pdf)
+- [R Markdown Cheat Sheet](Cheatsheets/RMarkdown.pdf)
+
+![](Cheatsheets/R%20Studio%20Cheat%20Sheet.pdf){fig-alt="RStudio cheat sheet" width="90%" height="500"}
+
+![](Cheatsheets/RMarkdown.pdf){fig-alt="R Markdown cheat sheet" width="90%" height="500"}
 
 
-<!-- -->
 
+:::{#quarto-navigation-envelope .hidden}
+[Warwick Statistics Society R Course 2026-2027]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyLXRpdGxl"}
+[Warwick Statistics Society R Course 2026-2027]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXItdGl0bGU="}
+[Welcome]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9pbmRleC5odG1sV2VsY29tZQ=="}
+[Introduction to R]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tMQ=="}
+[Introduction]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9JbnRyb2R1Y3Rpb24gdG8gUi9pbnRyb2R1Y3Rpb24gdG8gci5odG1sSW50cm9kdWN0aW9u"}
+[Data types]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9JbnRyb2R1Y3Rpb24gdG8gUi9kYXRhIHR5cGVzLmh0bWxEYXRhLXR5cGVz"}
+[Data structures]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9JbnRyb2R1Y3Rpb24gdG8gUi9kYXRhIHN0cnVjdHVyZXMuaHRtbERhdGEtc3RydWN0dXJlcw=="}
+[Operators]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9JbnRyb2R1Y3Rpb24gdG8gUi9vcGVyYXRvcnMuaHRtbE9wZXJhdG9ycw=="}
+[Variables]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9JbnRyb2R1Y3Rpb24gdG8gUi92YXJpYWJsZXMuaHRtbFZhcmlhYmxlcw=="}
+[Control structures]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9JbnRyb2R1Y3Rpb24gdG8gUi9jb250cm9sIHN0cnVjdHVyZXMuaHRtbENvbnRyb2wtc3RydWN0dXJlcw=="}
+[Custom functions]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9JbnRyb2R1Y3Rpb24gdG8gUi9mdW5jdGlvbnMuaHRtbEN1c3RvbS1mdW5jdGlvbnM="}
+[Random numbers]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9JbnRyb2R1Y3Rpb24gdG8gUi9SYW5kb20gbnVtYmVycy5odG1sUmFuZG9tLW51bWJlcnM="}
+[Figures]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9JbnRyb2R1Y3Rpb24gdG8gUi9maWd1cmVzLmh0bWxGaWd1cmVz"}
+[Theory of Programming]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tMg=="}
+[Purpose of Programming]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9UaGVvcnkgb2YgUHJvZ3JhbW1pbmcvUHVycG9zZSBvZiBQcm9ncmFtbWluZy5odG1sUHVycG9zZS1vZi1Qcm9ncmFtbWluZw=="}
+[Control Structures &amp; Code Abstraction]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9UaGVvcnkgb2YgUHJvZ3JhbW1pbmcvQ29udHJvbCBTdHJ1Y3R1cmVzIGFuZCBBYnN0cmFjdGlvbi5odG1sQ29udHJvbC1TdHJ1Y3R1cmVzLSYtQ29kZS1BYnN0cmFjdGlvbg=="}
+[Programming Best Practices]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9UaGVvcnkgb2YgUHJvZ3JhbW1pbmcvUHJvZ3JhbW1pbmcgQmVzdCBQcmFjdGljZXMuaHRtbFByb2dyYW1taW5nLUJlc3QtUHJhY3RpY2Vz"}
+[Time and Space Efficiency]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9UaGVvcnkgb2YgUHJvZ3JhbW1pbmcvVGltZSBhbmQgU3BhY2UgRWZmaWNpZW5jeS5odG1sVGltZS1hbmQtU3BhY2UtRWZmaWNpZW5jeQ=="}
+[Interpreters vs Compilers]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9UaGVvcnkgb2YgUHJvZ3JhbW1pbmcvSW50ZXJwcmV0ZXIgdnMgQ29tcGlsZXJzLmh0bWxJbnRlcnByZXRlcnMtdnMtQ29tcGlsZXJz"}
+[Efficiency in R]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9UaGVvcnkgb2YgUHJvZ3JhbW1pbmcvRWZmaWNpZW5jeSBpbiBSLmh0bWxFZmZpY2llbmN5LWluLVI="}
+[Data Structures and Algorithms]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9UaGVvcnkgb2YgUHJvZ3JhbW1pbmcvRGF0YSBTdHJ1Y3R1cmVzIGFuZCBBbGdvcml0aG1zLmh0bWxEYXRhLVN0cnVjdHVyZXMtYW5kLUFsZ29yaXRobXM="}
+[Mathematics to R]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tMw=="}
+[Introduction]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYXRoZW1hdGljcyB0byBDb2RlL01hdGhlbWF0aWNzIHRvIENvZGUgaW50cm8uaHRtbEludHJvZHVjdGlvbg=="}
+[Mathematical intuition behind coding]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYXRoZW1hdGljcyB0byBDb2RlL01hdGhlbWF0aWNzIHRvIENvZGUgaW50dWl0Lmh0bWxNYXRoZW1hdGljYWwtaW50dWl0aW9uLWJlaGluZC1jb2Rpbmc="}
+[Euclidean Algorithm — Translating Math into Code]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYXRoZW1hdGljcyB0byBDb2RlL01hdGhlbWF0aWNzIHRvIENvZGUgRXVjbGlkZWFuIEV4YW1wbGUuaHRtbEV1Y2xpZGVhbi1BbGdvcml0aG0t4oCULVRyYW5zbGF0aW5nLU1hdGgtaW50by1Db2Rl"}
+[Monte Carlo Approximation of π — Translating Math into Code]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYXRoZW1hdGljcyB0byBDb2RlL01hdGhlbWF0aWNzIHRvIENvZGUgTW9udGVDYXJsbyBFeGFtcGxlLmh0bWxNb250ZS1DYXJsby1BcHByb3hpbWF0aW9uLW9mLc+ALeKAlC1UcmFuc2xhdGluZy1NYXRoLWludG8tQ29kZQ=="}
+[Newton–Raphson Method — Translating Math into Code]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYXRoZW1hdGljcyB0byBDb2RlL01hdGhlbWF0aWNzIHRvIENvZGUgTmV3dG9uUmFwaCBFeGFtcGxlLmh0bWxOZXd0b27igJNSYXBoc29uLU1ldGhvZC3igJQtVHJhbnNsYXRpbmctTWF0aC1pbnRvLUNvZGU="}
+[Markov Chains]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYXRoZW1hdGljcyB0byBDb2RlL01hdGhlbWF0aWNzIHRvIENvZGUgTWFya292Q2hhaW4gRXhhbXBsZS5odG1sTWFya292LUNoYWlucw=="}
+[Linear modelling]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tNA=="}
+[Introduction]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9Nb2RlbGxpbmcvTGluZWFyIG1vZGVsbGluZyBpbnRyby5odG1sSW50cm9kdWN0aW9u"}
+[What is a linear model?]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9Nb2RlbGxpbmcvV2hhdCBpcyBhIGxpbmVhciBtb2RlbC5odG1sV2hhdC1pcy1hLWxpbmVhci1tb2RlbD8="}
+[Loading in data]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9Nb2RlbGxpbmcvTG9hZGluZyBpbiBkYXRhLmh0bWxMb2FkaW5nLWluLWRhdGE="}
+[Fitting a model with continuous data]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9Nb2RlbGxpbmcvQ29udGludW91cyBkYXRhLmh0bWxGaXR0aW5nLWEtbW9kZWwtd2l0aC1jb250aW51b3VzLWRhdGE="}
+[Fitting a model with categorical data]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9Nb2RlbGxpbmcvQ2F0ZWdvcmljYWwgZGF0YS5odG1sRml0dGluZy1hLW1vZGVsLXdpdGgtY2F0ZWdvcmljYWwtZGF0YQ=="}
+[Model diagnostics]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9Nb2RlbGxpbmcvRGlhZ25vc3RpY3MuaHRtbE1vZGVsLWRpYWdub3N0aWNz"}
+[Check your understanding]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9Nb2RlbGxpbmcvQ2hlY2sgeW91ciB1bmRlcnN0YW5kaW5nLmh0bWxDaGVjay15b3VyLXVuZGVyc3RhbmRpbmc="}
+[Generalised Linear Models]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tNQ=="}
+[Introduction to Generalised Linear Models]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9HTE1zL0ludHJvZHVjdGlvbiBHTE1zLmh0bWxJbnRyb2R1Y3Rpb24tdG8tR2VuZXJhbGlzZWQtTGluZWFyLU1vZGVscw=="}
+[Logistic Regression (Binary Data)]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9HTE1zL0xvZ2lzdGljIHJlZ3Jlc3Npb24uaHRtbExvZ2lzdGljLVJlZ3Jlc3Npb24tKEJpbmFyeS1EYXRhKQ=="}
+[Poisson Regression (Count Data)]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9HTE1zL1BvaXNzb24gcmVncmVzc2lvbi5odG1sUG9pc3Nvbi1SZWdyZXNzaW9uLShDb3VudC1EYXRhKQ=="}
+[Diagnostics and Inference for GLMs]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9HTE1zL0RpYWdub3N0aWNzIEdMTXMuaHRtbERpYWdub3N0aWNzLWFuZC1JbmZlcmVuY2UtZm9yLUdMTXM="}
+[Check Your Understanding]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9HTE1zL0NoZWNrIHlvdXIgdW5kZXJzdGFuZGluZy5odG1sQ2hlY2stWW91ci1VbmRlcnN0YW5kaW5n"}
+[Frequentist Statistics (Parametric Models)]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tNg=="}
+[Introduction to Statistics]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9GcmVxdWVudGlzdCBTdGF0aXN0aWNzL0ludHJvZHVjdGlvbiBTdGF0aXN0aWNzLmh0bWxJbnRyb2R1Y3Rpb24tdG8tU3RhdGlzdGljcw=="}
+[Likelihood, Score and Fisher Information]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9GcmVxdWVudGlzdCBTdGF0aXN0aWNzL2xpa2VsaWhvb2QuaHRtbExpa2VsaWhvb2QsLVNjb3JlLWFuZC1GaXNoZXItSW5mb3JtYXRpb24="}
+[Asymptotics and Confidence Intervals]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9GcmVxdWVudGlzdCBTdGF0aXN0aWNzL2FzeW1wdG90aWNzLmh0bWxBc3ltcHRvdGljcy1hbmQtQ29uZmlkZW5jZS1JbnRlcnZhbHM="}
+[Simulation in R: Tractable and Intractable Problems]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9GcmVxdWVudGlzdCBTdGF0aXN0aWNzL3NpbXVsYXRpb24uaHRtbFNpbXVsYXRpb24taW4tUjotVHJhY3RhYmxlLWFuZC1JbnRyYWN0YWJsZS1Qcm9ibGVtcw=="}
+[Hypothesis Testing]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9GcmVxdWVudGlzdCBTdGF0aXN0aWNzL2h5cG90aGVzaXMgdGVzdGluZy5odG1sSHlwb3RoZXNpcy1UZXN0aW5n"}
+[Worked Examples: The Whole Pipeline End to End]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9GcmVxdWVudGlzdCBTdGF0aXN0aWNzL3dvcmtlZCBleGFtcGxlcy5odG1sV29ya2VkLUV4YW1wbGVzOi1UaGUtV2hvbGUtUGlwZWxpbmUtRW5kLXRvLUVuZA=="}
+[Bayesian Statistics (Parametric Models)]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tNw=="}
+[Introduction to Bayesian Statistics]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9CYXllc2lhbiBTdGF0aXN0aWNzL0ludHJvZHVjdGlvbiBCYXllc2lhbi5odG1sSW50cm9kdWN0aW9uLXRvLUJheWVzaWFuLVN0YXRpc3RpY3M="}
+[Bayes' Theorem and the Posterior]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9CYXllc2lhbiBTdGF0aXN0aWNzL3Bvc3Rlcmlvci5odG1sQmF5ZXMnLVRoZW9yZW0tYW5kLXRoZS1Qb3N0ZXJpb3I="}
+[Priors and the Large-Sample Bridge]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9CYXllc2lhbiBTdGF0aXN0aWNzL3ByaW9ycy5odG1sUHJpb3JzLWFuZC10aGUtTGFyZ2UtU2FtcGxlLUJyaWRnZQ=="}
+[Bayesian Computation: Grid Approximation and MCMC]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9CYXllc2lhbiBTdGF0aXN0aWNzL2NvbXB1dGF0aW9uLmh0bWxCYXllc2lhbi1Db21wdXRhdGlvbjotR3JpZC1BcHByb3hpbWF0aW9uLWFuZC1NQ01D"}
+[Bayesian Testing and Model Comparison]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9CYXllc2lhbiBTdGF0aXN0aWNzL21vZGVsIGNvbXBhcmlzb24uaHRtbEJheWVzaWFuLVRlc3RpbmctYW5kLU1vZGVsLUNvbXBhcmlzb24="}
+[Worked Examples: The Whole Bayesian Pipeline]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9CYXllc2lhbiBTdGF0aXN0aWNzL3dvcmtlZCBleGFtcGxlcyBiYXllc2lhbi5odG1sV29ya2VkLUV4YW1wbGVzOi1UaGUtV2hvbGUtQmF5ZXNpYW4tUGlwZWxpbmU="}
+[Bayesian Forecasting: Time Series]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9CYXllc2lhbiBTdGF0aXN0aWNzL2ZvcmVjYXN0aW5nLmh0bWxCYXllc2lhbi1Gb3JlY2FzdGluZzotVGltZS1TZXJpZXM="}
+[Exploratory data analysis]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tOA=="}
+[cars dataset]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9FREEvQ2FycyBkYXRhc2V0Lmh0bWxjYXJzLWRhdGFzZXQ="}
+[dplyr: summary tables]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9FREEvc3VtbWFyeSB0YWJsZXMuaHRtbGRwbHlyOi1zdW1tYXJ5LXRhYmxlcw=="}
+[Data Wrangling with the tidyverse]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9FREEvdGlkeXZlcnNlLmh0bWxEYXRhLVdyYW5nbGluZy13aXRoLXRoZS10aWR5dmVyc2U="}
+[Data Visualisation]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tOQ=="}
+[Introduction to Data Visualisation]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vaW50cm92aXN1YWxpc2F0aW9uLmh0bWxJbnRyb2R1Y3Rpb24tdG8tRGF0YS1WaXN1YWxpc2F0aW9u"}
+[Data Import and Preparation in R]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vaW1wb3J0aW5nIGRhdGEuaHRtbERhdGEtSW1wb3J0LWFuZC1QcmVwYXJhdGlvbi1pbi1S"}
+[Introduction to ggplot2: The Grammar of Graphics]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vYmFzZVIgYW5kIGdncGxvdC5odG1sSW50cm9kdWN0aW9uLXRvLWdncGxvdDI6LVRoZS1HcmFtbWFyLW9mLUdyYXBoaWNz"}
+[Graph Customisation]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vY3VzdG9taXNpbmcgZ3JhcGhzLmh0bWxHcmFwaC1DdXN0b21pc2F0aW9u"}
+[Univariate Data]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vdW5pdmFyaWF0ZS5odG1sVW5pdmFyaWF0ZS1EYXRh"}
+[Visualising Bivariate Data]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vYml2YXJpYXRlLmh0bWxWaXN1YWxpc2luZy1CaXZhcmlhdGUtRGF0YQ=="}
+[Visualising Time]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vdGltZWdyYXBoLmh0bWxWaXN1YWxpc2luZy1UaW1l"}
+[Visualising Multiple Variables]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vbXVsdGl2YXIuaHRtbFZpc3VhbGlzaW5nLU11bHRpcGxlLVZhcmlhYmxlcw=="}
+[Specialised Visualisation Techniques]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vb3RoZXJncmFwaHMuaHRtbFNwZWNpYWxpc2VkLVZpc3VhbGlzYXRpb24tVGVjaG5pcXVlcw=="}
+[Best Practices]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9EYXRhIFZpc3VhbGlzYXRpb24vYWR2aWNlLmh0bWxCZXN0LVByYWN0aWNlcw=="}
+[Report Writing]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tMTA="}
+[Introduction to Report Writing]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9SZXBvcnQgV3JpdGluZy9yZXBvcnRpbnRyby5odG1sSW50cm9kdWN0aW9uLXRvLVJlcG9ydC1Xcml0aW5n"}
+[Report Structure]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9SZXBvcnQgV3JpdGluZy9yZXBvcnRzdHJ1Y3R1cmUuaHRtbFJlcG9ydC1TdHJ1Y3R1cmU="}
+[How to Report Statistical Results]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9SZXBvcnQgV3JpdGluZy9yZXBvcnRyZXBvcnRpbmcuaHRtbEhvdy10by1SZXBvcnQtU3RhdGlzdGljYWwtUmVzdWx0cw=="}
+[Reproducibility and Workflow]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9SZXBvcnQgV3JpdGluZy9yZXBvcnRyZXByb2R1Y2liaWxpdHkuaHRtbFJlcHJvZHVjaWJpbGl0eS1hbmQtV29ya2Zsb3c="}
+[English and Style]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9SZXBvcnQgV3JpdGluZy9yZXBvcnRlbmdsaXNoLmh0bWxFbmdsaXNoLWFuZC1TdHlsZQ=="}
+[How to Use AI/LLMs for your studies]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9SZXBvcnQgV3JpdGluZy9yZXBvcnRhaS5odG1sSG93LXRvLVVzZS1BSS9MTE1zLWZvci15b3VyLXN0dWRpZXM="}
+[Python for R Users]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tMTE="}
+[Python for R Users: Setup and Basics]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9QeXRob24vSW50cm9kdWN0aW9uIFB5dGhvbi5odG1sUHl0aG9uLWZvci1SLVVzZXJzOi1TZXR1cC1hbmQtQmFzaWNz"}
+[NumPy: Arrays and Vectorised Computing]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9QeXRob24vbnVtcHkuaHRtbE51bVB5Oi1BcnJheXMtYW5kLVZlY3RvcmlzZWQtQ29tcHV0aW5n"}
+[pandas: DataFrames for Data Wrangling]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9QeXRob24vcGFuZGFzLmh0bWxwYW5kYXM6LURhdGFGcmFtZXMtZm9yLURhdGEtV3JhbmdsaW5n"}
+[R vs Python: Key Differences]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9QeXRob24vUiB2cyBQeXRob24uaHRtbFItdnMtUHl0aG9uOi1LZXktRGlmZmVyZW5jZXM="}
+[Machine Learning (R and Python)]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tMTI="}
+[Introduction to Machine Learning]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL0ludHJvZHVjdGlvbiBNTC5odG1sSW50cm9kdWN0aW9uLXRvLU1hY2hpbmUtTGVhcm5pbmc="}
+[Feature Spaces and Data Augmentation]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL0ZlYXR1cmUgc3BhY2VzIGFuZCBhdWdtZW50YXRpb24uaHRtbEZlYXR1cmUtU3BhY2VzLWFuZC1EYXRhLUF1Z21lbnRhdGlvbg=="}
+[Supervised Learning: Classification]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL1N1cGVydmlzZWQgbGVhcm5pbmcuaHRtbFN1cGVydmlzZWQtTGVhcm5pbmc6LUNsYXNzaWZpY2F0aW9u"}
+[Kernel Methods and the Kernel Trick]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL0tlcm5lbCBtZXRob2RzLmh0bWxLZXJuZWwtTWV0aG9kcy1hbmQtdGhlLUtlcm5lbC1Ucmljaw=="}
+[Gaussian Processes]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL0dhdXNzaWFuIHByb2Nlc3Nlcy5odG1sR2F1c3NpYW4tUHJvY2Vzc2Vz"}
+[Model Evaluation and Data Leakage]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL01vZGVsIGV2YWx1YXRpb24uaHRtbE1vZGVsLUV2YWx1YXRpb24tYW5kLURhdGEtTGVha2FnZQ=="}
+[Regularisation and Cross-Validation]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL1JlZ3VsYXJpc2F0aW9uIGFuZCBjcm9zcy12YWxpZGF0aW9uLmh0bWxSZWd1bGFyaXNhdGlvbi1hbmQtQ3Jvc3MtVmFsaWRhdGlvbg=="}
+[Hyperparameter Selection]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL0h5cGVycGFyYW1ldGVyIHNlbGVjdGlvbi5odG1sSHlwZXJwYXJhbWV0ZXItU2VsZWN0aW9u"}
+[Unsupervised Learning: Clustering and PCA]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL1Vuc3VwZXJ2aXNlZCBsZWFybmluZy5odG1sVW5zdXBlcnZpc2VkLUxlYXJuaW5nOi1DbHVzdGVyaW5nLWFuZC1QQ0E="}
+[Artificial Neural Networks and Deep Learning]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyOi9NYWNoaW5lIExlYXJuaW5nL0RlZXAgbGVhcm5pbmcuaHRtbEFydGlmaWNpYWwtTmV1cmFsLU5ldHdvcmtzLWFuZC1EZWVwLUxlYXJuaW5n"}
+[Home]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6SG9tZQ=="}
+[/index.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2luZGV4Lmh0bWw="}
+[Downloading R]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6RG93bmxvYWRpbmcgUg=="}
+[/about.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2Fib3V0Lmh0bWw="}
+[Cheatsheets]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6Q2hlYXRzaGVldHM="}
+[/cheatsheets.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2NoZWF0c2hlZXRzLmh0bWw="}
+[Data]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6RGF0YQ=="}
+[/Data/Raw data.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L0RhdGEvUmF3IGRhdGEuaHRtbA=="}
+[https://github.com/PT2412/Warwick-Statistics-Society-R-Course-2026-27]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLW5hdmJhci10b29sczpodHRwczovL2dpdGh1Yi5jb20vUFQyNDEyL1dhcndpY2stU3RhdGlzdGljcy1Tb2NpZXR5LVItQ291cnNlLTIwMjYtMjc="}
+:::
+
+
+
+:::{#quarto-meta-markdown .hidden}
+[Downloading R – Warwick Statistics Society R Course 2026-2027]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLW1ldGF0aXRsZQ=="}
+[Downloading R – Warwick Statistics Society R Course 2026-2027]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLXR3aXR0ZXJjYXJkdGl0bGU="}
+[Downloading R – Warwick Statistics Society R Course 2026-2027]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLW9nY2FyZHRpdGxl"}
+[Warwick Statistics Society R Course 2026-2027]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLW1ldGFzaXRlbmFtZQ=="}
+[]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLXR3aXR0ZXJjYXJkZGVzYw=="}
+[]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLW9nY2FyZGRkZXNj"}
+:::
+
+
+
+
+&lt;!-- --&gt;
+
+::: {.quarto-embedded-source-code}
+```````````````````{.markdown shortcodes="false"}
+---
+title: "Downloading R"
+format: 
+  html:
+    fig-width: 12
+    fig-height: 6
+    code-fold: show
+    code-tools: true
+    code-block-bg: true
+    code-block-border-left: "#31BAE9"
+    toc: true
+    code-copy: true
+    number_sections: true
+    echo: fenced
+---
+
+# Before you start
+
+This guide explains how to set up R and RStudio on Windows or macOS for ST117 and the rest of this course.
+
+You need to install three things, in this order:
+
+1. **R** - the programming language itself. You will rarely open R directly.
+2. **RStudio** - the app you use to write code, run R, view plots and edit R Markdown files.
+3. **TinyTeX** - a small LaTeX installation that lets RStudio knit R Markdown (`.Rmd`) files to PDF. TinyTeX is installed from inside RStudio.
+
+Install R first, then RStudio. RStudio will usually find R automatically.
+
+::: {.callout-tip title="Which computer do I have?"}
+- **Windows:** open **Settings → System → About**. Check whether the system type is x64-based or ARM-based.
+- **Mac:** open the Apple menu and choose **About This Mac**. Apple M1/M2/M3 etc. is Apple silicon; Intel is an Intel Mac. Also note the macOS version.
+:::
+
+You can instead use [Posit Cloud](https://posit.cloud) in a web browser. This is useful if you only have a Chromebook or tablet. The free plan has a monthly usage limit, but it is sufficient for getting started.
+
+# Windows installation
+
+## Install R
+
+1. Go to the [CRAN R project download page](https://cran.r-project.org/index.html).
+2. Select **Download R for Windows**.
+3. Select **base**.
+4. Download the latest Windows R installer.
+5. Run the downloaded `.exe` file and accept the default options.
+
+Keep the default installation location, such as `C:\Program Files\R\R-4.6.2`, and leave the Registry entries ticked. RStudio uses these entries to find R.
+
+You do not need to create a desktop shortcut because R is normally used through RStudio.
+
+![On the CRAN home page, select Download R for Windows.](images/cran-download-windows.png){fig-alt="CRAN home page showing the Download R for Windows link" width="85%"}
+
+![Select base when installing R for the first time.](images/cran-windows-base.png){fig-alt="The R for Windows subdirectories, with base highlighted" width="85%"}
+
+![Download the latest R installer for Windows.](images/cran-windows-installer.png){fig-alt="CRAN page for the latest R installer on Windows" width="85%"}
+
+## Install RStudio
+
+1. Go to the [Posit RStudio download page](https://posit.co/download/rstudio-desktop/).
+2. Download the Windows `.exe` installer.
+3. Run the installer and accept the installation location, or choose a location you prefer.
+4. Search for RStudio in the Start menu. Right-click it and choose **Pin to taskbar** or **Pin to Start** if you want a shortcut.
+
+![Download the Windows installer from the RStudio Desktop download page.](images/rstudio-download-windows.png){fig-alt="RStudio download page with the Windows installer selected" width="85%"}
+
+::: {.callout-important title="Windows on ARM"}
+Windows laptops with Snapdragon or another ARM processor should use the normal x64 R installer and the normal RStudio `.exe`. RStudio runs on ARM through Windows 11 emulation and should be paired with x64 R, not CRAN's experimental ARM build.
+
+R no longer supports 32-bit Windows. The current RStudio release requires Windows 11.
+:::
+
+# macOS installation
+
+## Install R
+
+1. Go to the [CRAN R project download page](https://cran.r-project.org/index.html).
+2. Select **Download R for macOS**.
+3. Under **Latest release**, download the installer that matches your Mac:
+
+| Your Mac | File to download |
+|---|---|
+| Apple silicon (M1, M2, M3 or later) | `R-...-arm64.pkg` |
+| Intel | `R-...-x86_64.pkg` |
+
+Open the `.pkg` file and click through **Continue → Agree → Install**. Enter your Mac password when prompted. If macOS asks to access your Downloads folder, click **Allow**.
+
+You do not need XQuartz or the Xcode command line tools for this course.
+
+![On the CRAN macOS page, choose the arm64 installer for Apple silicon or the x86_64 installer for Intel Macs.](images/cran-macos-download.png){fig-alt="CRAN macOS download page showing Apple silicon and Intel installers" width="85%"}
+
+## Install RStudio
+
+1. Go to the [Posit RStudio download page](https://posit.co/download/rstudio-desktop/).
+2. Download the macOS `.dmg` installer. The Universal version works on Apple silicon and Intel Macs.
+3. Open the `.dmg`.
+4. Drag the RStudio icon into the Applications folder.
+5. Eject the RStudio disk image.
+6. Open RStudio from Applications.
+
+The first time macOS may ask whether you are sure about opening an app downloaded from the internet. Select **Open**. To keep RStudio handy, right-click its Dock icon and choose **Options → Keep in Dock**.
+
+The macOS Universal RStudio release works on both Apple silicon and Intel Macs.
+
+![Download the Universal macOS RStudio release.](images/rstudio-download-macos.png){fig-alt="RStudio download page with the macOS Universal release selected" width="85%"}
+
+::: {.callout-warning title="Do not run RStudio from the disk image"}
+Always drag RStudio into Applications and open it there. If you skip this step, RStudio may appear to work until the disk image is ejected.
+:::
+
+Older Macs may not meet the macOS requirement of the current RStudio release. Download a compatible older release from [Posit's previous releases page](https://docs.posit.co/previous-versions/rstudio/).
+
+# Linking R and RStudio
+
+Open RStudio after installing R. The **Console** pane should display a startup message containing the R version, such as:
+
+```r
+R version 4.6.2 (2026-10-29) -- "Diversified Portfolio"
+```
+
+If RStudio finds R, no further linking is needed.
+
+![After RStudio opens successfully, the Console displays the installed R version.](images/rstudio-first-launch.png){fig-alt="RStudio Console after successfully starting R" width="85%"}
+
+## Windows
+
+If RStudio asks you to choose an R installation:
+
+- Select the R version you installed.
+- Or browse to `C:\Program Files\R\R-4.6.2`.
+
+To change the R version later, go to **Tools → Global Options → General → Basic**, click **Change** next to R version, choose R and reopen RStudio. You can also hold **Ctrl** while opening RStudio to show the chooser.
+
+## macOS
+
+RStudio uses the R installed in the standard location on macOS. It has no R version chooser. If RStudio cannot find R, rerun the R `.pkg` installer, then quit RStudio completely with **Cmd+Q** and reopen it.
+
+# Finding your way around RStudio
+
+RStudio is divided into four main panes:
+
+| Pane | What it is for |
+|---|---|
+| **Source** | Writing and saving `.R` scripts and `.Rmd` R Markdown files |
+| **Console** | Running R commands and viewing their immediate results |
+| **Environment** | Viewing datasets, variables and models in the current R session |
+| **Files / Plots / Packages / Help** | Browsing files, viewing plots, managing packages and reading documentation |
+
+The Source pane appears when you open or create a file. Until then, the Console may fill the left side of RStudio.
+
+Useful console commands include:
+
+```r
+R.version.string   # print the R version
+?mean              # open the help page for mean()
+```
+
+You can change RStudio's theme and font size in **Tools → Global Options → Appearance**. **Pane Layout** lets you rearrange the panes. The small square icons at the top-right of each pane minimise or maximise it.
+
+![RStudio's four main panes: Source, Console, Environment and Files/Plots/Packages/Help.](images/rstudio-four-panes.png){fig-alt="RStudio interface showing the four main panes" width="85%"}
+
+# Check that everything works
+
+Create an R script with **File → New File → R Script**. Copy these lines into it and press **Ctrl+Enter** on Windows or **Cmd+Return** on macOS to run one line at a time:
+
+```r
+R.version.string
+x &lt;- rnorm(100)
+hist(x)
+install.packages("ggplot2")
+library(ggplot2)
+```
+
+- The first line prints the R version.
+- The second creates 100 random values.
+- The third creates a histogram in the Plots pane.
+- The fourth installs the `ggplot2` package.
+- The fifth loads it without an error.
+
+For a clean RStudio session, go to **Tools → Global Options → General → Basic** and:
+
+- Untick **Restore .RData into workspace at startup**.
+- Set **Save workspace to .RData on exit** to **Never**.
+
+# Installing R packages
+
+Packages add functions to R. Install a package once with `install.packages()` and load it with `library()` whenever you start a session or at the top of every R Markdown document:
+
+```r
+install.packages("tidyverse")  # once per computer
+library(tidyverse)             # in each R session or R Markdown document
+```
+
+You can also install packages using the **Packages** pane.
+
+## Common packages
+
+Install the main packages used in this course with:
+
+```r
+install.packages(c("tidyverse", "kableExtra", "patchwork", "car", "GGally"))
+```
+
+| Package | What it is used for |
+|---|---|
+| `tidyverse` | Data manipulation and plotting with packages including `dplyr`, `tidyr`, `readr` and `ggplot2` |
+| `kableExtra` | Well-formatted tables in R Markdown |
+| `patchwork` | Combining several `ggplot2` plots |
+| `car` | Regression tools such as `vif()`, `Anova()` and `qqPlot()` |
+| `GGally` | Scatterplot matrices with `ggpairs()` |
+
+Some packages are included with R and only need loading. Examples include `MASS` and `stats`. The `stats` package, which provides `lm()`, `t.test()` and other functions, is loaded automatically.
+
+## Package libraries and R updates
+
+Run `.libPaths()` to see where R stores your packages. Installed packages remain after closing RStudio or restarting the computer.
+
+| What you update | What happens to packages |
+|---|---|
+| RStudio | Packages remain; they belong to R, not RStudio |
+| R within the same minor series, such as 4.6.1 to 4.6.2 | Packages remain |
+| R to a new minor version, such as 4.5 to 4.6 | Reinstall the packages; the new R starts with an empty library |
+
+After a minor R update, run the installation command again. You can also reinstall packages from an existing library using the old library path:
+
+```r
+# Windows
+old &lt;- "C:/Users/&lt;you&gt;/AppData/Local/R/win-library/4.5"
+install.packages(
+  rownames(installed.packages(lib.loc = old, priority = "NA"))
+)
+```
+
+Replace `4.5` with the old R version and `&lt;you&gt;` with your Windows username. On macOS, use the matching package library under `/Library/Frameworks/R.framework/Versions/`.
+
+# R Markdown and PDF knitting
+
+R Markdown (`.Rmd`) combines written text, R code and code output in one document. Knitting a document converts it to PDF, HTML or Word.
+
+## Install rmarkdown and TinyTeX
+
+Run these lines in the RStudio Console:
+
+```r
+install.packages(c("rmarkdown", "tinytex"))
+tinytex::install_tinytex()
+```
+
+TinyTeX installation takes several minutes and prints extensive output. Once the `&gt;` prompt returns, close RStudio completely and reopen it. Then check the installation:
+
+```r
+tinytex::is_tinytex()
+# [1] TRUE
+```
+
+![A successful check prints TRUE in the RStudio Console.](images/tinytex-is-tinytex.png){fig-alt="RStudio Console showing tinytex is_tinytex returns TRUE" width="85%"}
+
+::: {.callout-note title="Windows and macOS differences"}
+- **Windows:** TinyTeX is installed in the current user's folder, so administrator access is not normally required.
+- **macOS:** TinyTeX is installed in `~/Library/TinyTeX`. macOS may ask for your password while setting it up. Knitting will still work if you decline that prompt.
+- **Existing LaTeX installation:** if you already use MiKTeX on Windows or MacTeX on macOS, you do not need TinyTeX. `install_tinytex()` will detect it and ask before proceeding.
+:::
+
+## Create and knit your first R Markdown file
+
+1. Choose **File → New File → R Markdown**.
+2. Enter a title and author name.
+3. Select **PDF** as the output format and click **OK**.
+4. Save the new `.Rmd` file in a new project or working folder.
+5. Click **Knit**, or press **Ctrl+Shift+K** on Windows or **Cmd+Shift+K** on macOS.
+
+The first knit may take longer because TinyTeX downloads LaTeX packages as they are needed. Keep an internet connection until it finishes. The PDF will be saved beside the `.Rmd` file.
+
+![Create a new R Markdown document from the RStudio File menu.](images/rstudio-new-rmarkdown.png){fig-alt="RStudio File menu showing R Markdown selected" width="70%"}
+
+![Select Document and PDF, then enter the title and author name.](images/rmarkdown-pdf-dialog.png){fig-alt="RStudio New R Markdown dialog with PDF selected" width="70%"}
+
+![Use the Knit button to render the R Markdown document to PDF.](images/rstudio-knit-button.png){fig-alt="RStudio editor toolbar with the Knit button highlighted" width="85%"}
+
+![The knitted PDF contains the report text and output from the R code.](images/rmarkdown-knitted-output.png){fig-alt="Example two-page knitted R Markdown PDF with text and a plot" width="85%"}
+
+An R Markdown document contains:
+
+1. A YAML header between `---` lines.
+2. Markdown text for headings and paragraphs.
+3. R code chunks that run when the document is knitted.
+
+```yaml
+---
+title: "My first report"
+author: "Your Name"
+output: pdf_document
+---
+```
+
+````r
+quarto-executable-code-5450563D
+
+```r
+x &lt;- rnorm(100)
+mean(x)
+```</code></pre>
+<p>Use <strong>Visual</strong> to edit in a word-processor-style view, or <strong>Source</strong> to view and edit the raw Markdown. In RStudio:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>Windows</th>
+<th>macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Knit document</td>
+<td>Ctrl+Shift+K</td>
+<td>Cmd+Shift+K</td>
+</tr>
+<tr class="even">
+<td>Insert a code chunk</td>
+<td>Ctrl+Alt+I</td>
+<td>Cmd+Option+I</td>
+</tr>
+<tr class="odd">
+<td>Run current chunk</td>
+<td>Ctrl+Shift+Enter</td>
+<td>Cmd+Shift+Return</td>
+</tr>
+<tr class="even">
+<td>Run current line</td>
+<td>Ctrl+Enter</td>
+<td>Cmd+Return</td>
+</tr>
+</tbody>
+</table>
+<p>If someone gives you an R Markdown file, open it with <strong>File → Open File</strong>, or press <strong>Ctrl+O</strong> on Windows or <strong>Cmd+O</strong> on macOS. Double-clicking an <code>.Rmd</code> may open it in another application. To make RStudio the default:</p>
+<ul>
+<li><strong>Windows:</strong> right-click the file, choose <strong>Open with → Choose another app</strong>, select RStudio and choose <strong>Always</strong>.</li>
+<li><strong>macOS:</strong> right-click the file, choose <strong>Get Info</strong>, set <strong>Open with</strong> to RStudio and click <strong>Change All</strong>.</li>
+</ul>
+<div class="callout callout-style-default callout-important callout-titled" title="Knitting starts from scratch">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Knitting starts from scratch
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>When you knit, R runs the whole document in a fresh session. Objects typed into the Console are not available in it. Everything the document uses — loaded data, variables and loaded packages — must be created or loaded in code inside the <code>.Rmd</code>.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="troubleshooting" class="level1">
+<h1>Troubleshooting</h1>
+<ul>
+<li><strong>Mac installer refuses to run:</strong> you may have downloaded R for the wrong Mac architecture or your macOS is too old. Check your chip and macOS version, then download the matching installer.</li>
+<li><strong>macOS blocks RStudio:</strong> open <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>.</li>
+<li><strong>Package installation asks whether to compile from source:</strong> enter <code>no</code>. Prebuilt packages are usually easier and work better for course use.</li>
+<li><strong>Windows asks to use a personal library:</strong> answer <strong>Yes</strong>. Packages can then be saved in your user folder.</li>
+<li><strong>Rtools warning on Windows:</strong> Rtools is only needed to build source packages, so it can be ignored for these instructions.</li>
+<li><strong>A package disappears after updating R:</strong> move to a new minor R version and reinstall your packages.</li>
+<li><strong>Knitting reports “No LaTeX installation detected”:</strong> run the TinyTeX installation steps again, then fully close and reopen RStudio.</li>
+<li><strong>Knitting reports a missing <code>.sty</code> file:</strong> update TinyTeX with <code>tinytex::tlmgr_update()</code> and knit again. If the problem remains, run <code>tinytex::reinstall_tinytex()</code>.</li>
+<li><strong>TinyTeX reports “Remote repository is newer than local”:</strong> reinstall it with <code>tinytex::reinstall_tinytex()</code>.</li>
+<li><strong>Knitting stops with “Quitting from lines …”:</strong> inspect the code chunk at those lines. The most common cause is an object that only exists in the Console rather than in a chunk.</li>
+</ul>
+</section>
+<section id="cheatsheets" class="level1">
+<h1>Cheatsheets</h1>
+<p>These PDF cheatsheets provide quick reference for RStudio and R Markdown:</p>
+<ul>
+<li><a href="Cheatsheets/R Studio Cheat Sheet.pdf">RStudio Cheat Sheet</a></li>
+<li><a href="Cheatsheets/RMarkdown.pdf">R Markdown Cheat Sheet</a></li>
+</ul>
+<p><embed src="Cheatsheets/R Studio Cheat Sheet.pdf" style="width:90.0%" alt="RStudio cheat sheet" height="500"></p>
+<p><embed src="Cheatsheets/RMarkdown.pdf" style="width:90.0%" alt="R Markdown cheat sheet" height="500"> ``````````````````` :::</p>
 </section>
 
 </main> <!-- /main -->
@@ -1515,63 +2475,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       }
     }
   });
-  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Using R"</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span><span class="co"> </span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    fig-width: 12</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    fig-height: 6</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">    code-fold: show</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">    code-tools: true</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">    code-block-bg: true</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">    code-block-border-left: "#31BAE9"</span></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">    toc: true</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">    code-copy: true</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">    number_sections: true</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">    echo: fenced</span></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="fu"># Accessing R</span></span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>Please ensure that you have access to R. This can be a local version on your computer (<span class="co">[</span><span class="ot">Warwick download link</span><span class="co">](https://anorien.csc.warwick.ac.uk/CRAN/)</span>) or <span class="co">[</span><span class="ot">online</span><span class="co">](https://noteable.edina.ac.uk)</span>.</span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>If you have a local version, it is also worth downloading an IDE (integrated development environment). I personally use <span class="co">[</span><span class="ot">RStudio</span><span class="co">](https://posit.co/download/rstudio-desktop/)</span>.</span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>Whether you use R locally or in a browser-based environment, the most important thing is that you can run code, inspect the results, and save your work. This course is designed so the examples will work in both a simple R script and in a Quarto document.</span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="fu">## How to use this course</span></span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>Each section is written as a mix of:</span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>short explanations of the key ideas,</span>
-<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>concrete code examples you can run,</span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>practical checks to test your understanding.</span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>Start by reading the introductory pages, then run the examples yourself. When a page includes a “Check your understanding” exercise, try solving it before opening the answer.</span>
-<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>The course is deliberately written for two readers at once. If you are **finding it hard**, stick to the core explanation and the code examples — you do not need to absorb every detail on the first pass. If you **already know the basics and want more**, watch for the green **"Going further" boxes**, which point to cooler packages, neater techniques and deeper ideas you can safely explore (or skip). See the <span class="co">[</span><span class="ot">Welcome page</span><span class="co">](index.qmd)</span> for a fuller description of how to read the course at your own level.</span>
-<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a><span class="fu">## Navigation tips</span></span>
-<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>The course is organised by topic rather than by difficulty. If you are new to R, follow the **Introduction to R** section first. If you already know the basics, you can move directly to the **Theory of Programming**, **Mathematics to R**, **Linear modelling**, **Exploratory data analysis**, **Data Visualisation**, or **Report Writing** sections.</span>
-<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a><span class="fu"># Creating a new document</span></span>
-<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>There are many possible files that you can create in R. The simplest is to create an R script. This allows you to write code, run code and produce output. You can also annotate your code through comments by writing <span class="in">`#`</span> and then adding any relevant text.</span>
-<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>Alternatively, you can create an R Markdown file. This combines chunks of R code with normal text. Thus, you can create lovely reports that blend code output (e.g. figures and tables) with analysis. There is a detailed <span class="co">[</span><span class="ot">Quarto</span><span class="co">](https://quarto.org/docs/get-started/)</span> getting-started guide on how to use these documents.</span>
-<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a><span class="fu"># R Studio and R Markdown</span></span>
-<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>The following are two cheatsheets produced by R Studio on using their software.</span>
-<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>(If the files are not loading, there also available on the GitHub under the <span class="in">`Cheatsheets`</span> folder <span class="co">[</span><span class="ot">link</span><span class="co">](https://github.com/PT2412/Warwick-Statistics-Society-R-Course-2026-27)</span>.)</span>
-<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a><span class="al">![](Cheatsheets/R%20Studio%20Cheat%20Sheet.pdf)</span>{fig-alt="R studio sheet, A4." width="90%" height="500"}</span>
-<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a><span class="al">![](Cheatsheets/RMarkdown.pdf)</span>{fig-alt="R Markdown sheet, A4." width="90%" height="500"}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
-</div></div></div></div></div>
+  </script>
 </div> <!-- /content -->
 
 

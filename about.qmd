@@ -1,5 +1,5 @@
 ---
-title: "Using R"
+title: "Downloading R"
 format: 
   html:
     fig-width: 12
@@ -14,42 +14,328 @@ format:
     echo: fenced
 ---
 
-# Accessing R
+# Before you start
 
-Please ensure that you have access to R. This can be a local version on your computer ([Warwick download link](https://anorien.csc.warwick.ac.uk/CRAN/)) or [online](https://noteable.edina.ac.uk).
+This guide explains how to set up R and RStudio on Windows or macOS for ST117 and the rest of this course.
 
-If you have a local version, it is also worth downloading an IDE (integrated development environment). I personally use [RStudio](https://posit.co/download/rstudio-desktop/).
+You need to install three things, in this order:
 
-Whether you use R locally or in a browser-based environment, the most important thing is that you can run code, inspect the results, and save your work. This course is designed so the examples will work in both a simple R script and in a Quarto document.
+1. **R** - the programming language itself. You will rarely open R directly.
+2. **RStudio** - the app you use to write code, run R, view plots and edit R Markdown files.
+3. **TinyTeX** - a small LaTeX installation that lets RStudio knit R Markdown (`.Rmd`) files to PDF. TinyTeX is installed from inside RStudio.
 
-## How to use this course
+Install R first, then RStudio. RStudio will usually find R automatically.
 
-Each section is written as a mix of:
+::: {.callout-tip title="Which computer do I have?"}
+- **Windows:** open **Settings → System → About**. Check whether the system type is x64-based or ARM-based.
+- **Mac:** open the Apple menu and choose **About This Mac**. Apple M1/M2/M3 etc. is Apple silicon; Intel is an Intel Mac. Also note the macOS version.
+:::
 
-- short explanations of the key ideas,
-- concrete code examples you can run,
-- practical checks to test your understanding.
+You can instead use [Posit Cloud](https://posit.cloud) in a web browser. This is useful if you only have a Chromebook or tablet. The free plan has a monthly usage limit, but it is sufficient for getting started.
 
-Start by reading the introductory pages, then run the examples yourself. When a page includes a “Check your understanding” exercise, try solving it before opening the answer.
+# Windows installation
 
-The course is deliberately written for two readers at once. If you are **finding it hard**, stick to the core explanation and the code examples — you do not need to absorb every detail on the first pass. If you **already know the basics and want more**, watch for the green **"Going further" boxes**, which point to cooler packages, neater techniques and deeper ideas you can safely explore (or skip). See the [Welcome page](index.qmd) for a fuller description of how to read the course at your own level.
+## Install R
 
-## Navigation tips
+1. Go to the [CRAN R project download page](https://cran.r-project.org/index.html).
+2. Select **Download R for Windows**.
+3. Select **base**.
+4. Download the latest Windows R installer.
+5. Run the downloaded `.exe` file and accept the default options.
 
-The course is organised by topic rather than by difficulty. If you are new to R, follow the **Introduction to R** section first. If you already know the basics, you can move directly to the **Theory of Programming**, **Mathematics to R**, **Linear modelling**, **Exploratory data analysis**, **Data Visualisation**, or **Report Writing** sections.
+Keep the default installation location, such as `C:\Program Files\R\R-4.6.2`, and leave the Registry entries ticked. RStudio uses these entries to find R.
 
-# Creating a new document
+You do not need to create a desktop shortcut because R is normally used through RStudio.
 
-There are many possible files that you can create in R. The simplest is to create an R script. This allows you to write code, run code and produce output. You can also annotate your code through comments by writing `#` and then adding any relevant text.
+![On the CRAN home page, select Download R for Windows.](images/cran-download-windows.png){fig-alt="CRAN home page showing the Download R for Windows link" width="85%"}
 
-Alternatively, you can create an R Markdown file. This combines chunks of R code with normal text. Thus, you can create lovely reports that blend code output (e.g. figures and tables) with analysis. There is a detailed [Quarto](https://quarto.org/docs/get-started/) getting-started guide on how to use these documents.
+![Select base when installing R for the first time.](images/cran-windows-base.png){fig-alt="The R for Windows subdirectories, with base highlighted" width="85%"}
 
-# R Studio and R Markdown
+![Download the latest R installer for Windows.](images/cran-windows-installer.png){fig-alt="CRAN page for the latest R installer on Windows" width="85%"}
 
-The following are two cheatsheets produced by R Studio on using their software.
+## Install RStudio
 
-(If the files are not loading, there also available on the GitHub under the `Cheatsheets` folder [link](https://github.com/PT2412/Warwick-Statistics-Society-R-Course-2026-27).)
+1. Go to the [Posit RStudio download page](https://posit.co/download/rstudio-desktop/).
+2. Download the Windows `.exe` installer.
+3. Run the installer and accept the installation location, or choose a location you prefer.
+4. Search for RStudio in the Start menu. Right-click it and choose **Pin to taskbar** or **Pin to Start** if you want a shortcut.
 
-![](Cheatsheets/R%20Studio%20Cheat%20Sheet.pdf){fig-alt="R studio sheet, A4." width="90%" height="500"}
+![Download the Windows installer from the RStudio Desktop download page.](images/rstudio-download-windows.png){fig-alt="RStudio download page with the Windows installer selected" width="85%"}
 
-![](Cheatsheets/RMarkdown.pdf){fig-alt="R Markdown sheet, A4." width="90%" height="500"}
+::: {.callout-important title="Windows on ARM"}
+Windows laptops with Snapdragon or another ARM processor should use the normal x64 R installer and the normal RStudio `.exe`. RStudio runs on ARM through Windows 11 emulation and should be paired with x64 R, not CRAN's experimental ARM build.
+
+R no longer supports 32-bit Windows. The current RStudio release requires Windows 11.
+:::
+
+# macOS installation
+
+## Install R
+
+1. Go to the [CRAN R project download page](https://cran.r-project.org/index.html).
+2. Select **Download R for macOS**.
+3. Under **Latest release**, download the installer that matches your Mac:
+
+| Your Mac | File to download |
+|---|---|
+| Apple silicon (M1, M2, M3 or later) | `R-...-arm64.pkg` |
+| Intel | `R-...-x86_64.pkg` |
+
+Open the `.pkg` file and click through **Continue → Agree → Install**. Enter your Mac password when prompted. If macOS asks to access your Downloads folder, click **Allow**.
+
+You do not need XQuartz or the Xcode command line tools for this course.
+
+![On the CRAN macOS page, choose the arm64 installer for Apple silicon or the x86_64 installer for Intel Macs.](images/cran-macos-download.png){fig-alt="CRAN macOS download page showing Apple silicon and Intel installers" width="85%"}
+
+## Install RStudio
+
+1. Go to the [Posit RStudio download page](https://posit.co/download/rstudio-desktop/).
+2. Download the macOS `.dmg` installer. The Universal version works on Apple silicon and Intel Macs.
+3. Open the `.dmg`.
+4. Drag the RStudio icon into the Applications folder.
+5. Eject the RStudio disk image.
+6. Open RStudio from Applications.
+
+The first time macOS may ask whether you are sure about opening an app downloaded from the internet. Select **Open**. To keep RStudio handy, right-click its Dock icon and choose **Options → Keep in Dock**.
+
+The macOS Universal RStudio release works on both Apple silicon and Intel Macs.
+
+![Download the Universal macOS RStudio release.](images/rstudio-download-macos.png){fig-alt="RStudio download page with the macOS Universal release selected" width="85%"}
+
+::: {.callout-warning title="Do not run RStudio from the disk image"}
+Always drag RStudio into Applications and open it there. If you skip this step, RStudio may appear to work until the disk image is ejected.
+:::
+
+Older Macs may not meet the macOS requirement of the current RStudio release. Download a compatible older release from [Posit's previous releases page](https://docs.posit.co/previous-versions/rstudio/).
+
+# Linking R and RStudio
+
+Open RStudio after installing R. The **Console** pane should display a startup message containing the R version, such as:
+
+```r
+R version 4.6.2 (2026-10-29) -- "Diversified Portfolio"
+```
+
+If RStudio finds R, no further linking is needed.
+
+![After RStudio opens successfully, the Console displays the installed R version.](images/rstudio-first-launch.png){fig-alt="RStudio Console after successfully starting R" width="85%"}
+
+## Windows
+
+If RStudio asks you to choose an R installation:
+
+- Select the R version you installed.
+- Or browse to `C:\Program Files\R\R-4.6.2`.
+
+To change the R version later, go to **Tools → Global Options → General → Basic**, click **Change** next to R version, choose R and reopen RStudio. You can also hold **Ctrl** while opening RStudio to show the chooser.
+
+## macOS
+
+RStudio uses the R installed in the standard location on macOS. It has no R version chooser. If RStudio cannot find R, rerun the R `.pkg` installer, then quit RStudio completely with **Cmd+Q** and reopen it.
+
+# Finding your way around RStudio
+
+RStudio is divided into four main panes:
+
+| Pane | What it is for |
+|---|---|
+| **Source** | Writing and saving `.R` scripts and `.Rmd` R Markdown files |
+| **Console** | Running R commands and viewing their immediate results |
+| **Environment** | Viewing datasets, variables and models in the current R session |
+| **Files / Plots / Packages / Help** | Browsing files, viewing plots, managing packages and reading documentation |
+
+The Source pane appears when you open or create a file. Until then, the Console may fill the left side of RStudio.
+
+Useful console commands include:
+
+```r
+R.version.string   # print the R version
+?mean              # open the help page for mean()
+```
+
+You can change RStudio's theme and font size in **Tools → Global Options → Appearance**. **Pane Layout** lets you rearrange the panes. The small square icons at the top-right of each pane minimise or maximise it.
+
+![RStudio's four main panes: Source, Console, Environment and Files/Plots/Packages/Help.](images/rstudio-four-panes.png){fig-alt="RStudio interface showing the four main panes" width="85%"}
+
+# Check that everything works
+
+Create an R script with **File → New File → R Script**. Copy these lines into it and press **Ctrl+Enter** on Windows or **Cmd+Return** on macOS to run one line at a time:
+
+```r
+R.version.string
+x <- rnorm(100)
+hist(x)
+install.packages("ggplot2")
+library(ggplot2)
+```
+
+- The first line prints the R version.
+- The second creates 100 random values.
+- The third creates a histogram in the Plots pane.
+- The fourth installs the `ggplot2` package.
+- The fifth loads it without an error.
+
+For a clean RStudio session, go to **Tools → Global Options → General → Basic** and:
+
+- Untick **Restore .RData into workspace at startup**.
+- Set **Save workspace to .RData on exit** to **Never**.
+
+# Installing R packages
+
+Packages add functions to R. Install a package once with `install.packages()` and load it with `library()` whenever you start a session or at the top of every R Markdown document:
+
+```r
+install.packages("tidyverse")  # once per computer
+library(tidyverse)             # in each R session or R Markdown document
+```
+
+You can also install packages using the **Packages** pane.
+
+## Common packages
+
+Install the main packages used in this course with:
+
+```r
+install.packages(c("tidyverse", "kableExtra", "patchwork", "car", "GGally"))
+```
+
+| Package | What it is used for |
+|---|---|
+| `tidyverse` | Data manipulation and plotting with packages including `dplyr`, `tidyr`, `readr` and `ggplot2` |
+| `kableExtra` | Well-formatted tables in R Markdown |
+| `patchwork` | Combining several `ggplot2` plots |
+| `car` | Regression tools such as `vif()`, `Anova()` and `qqPlot()` |
+| `GGally` | Scatterplot matrices with `ggpairs()` |
+
+Some packages are included with R and only need loading. Examples include `MASS` and `stats`. The `stats` package, which provides `lm()`, `t.test()` and other functions, is loaded automatically.
+
+## Package libraries and R updates
+
+Run `.libPaths()` to see where R stores your packages. Installed packages remain after closing RStudio or restarting the computer.
+
+| What you update | What happens to packages |
+|---|---|
+| RStudio | Packages remain; they belong to R, not RStudio |
+| R within the same minor series, such as 4.6.1 to 4.6.2 | Packages remain |
+| R to a new minor version, such as 4.5 to 4.6 | Reinstall the packages; the new R starts with an empty library |
+
+After a minor R update, run the installation command again. You can also reinstall packages from an existing library using the old library path:
+
+```r
+# Windows
+old <- "C:/Users/<you>/AppData/Local/R/win-library/4.5"
+install.packages(
+  rownames(installed.packages(lib.loc = old, priority = "NA"))
+)
+```
+
+Replace `4.5` with the old R version and `<you>` with your Windows username. On macOS, use the matching package library under `/Library/Frameworks/R.framework/Versions/`.
+
+# R Markdown and PDF knitting
+
+R Markdown (`.Rmd`) combines written text, R code and code output in one document. Knitting a document converts it to PDF, HTML or Word.
+
+## Install rmarkdown and TinyTeX
+
+Run these lines in the RStudio Console:
+
+```r
+install.packages(c("rmarkdown", "tinytex"))
+tinytex::install_tinytex()
+```
+
+TinyTeX installation takes several minutes and prints extensive output. Once the `>` prompt returns, close RStudio completely and reopen it. Then check the installation:
+
+```r
+tinytex::is_tinytex()
+# [1] TRUE
+```
+
+![A successful check prints TRUE in the RStudio Console.](images/tinytex-is-tinytex.png){fig-alt="RStudio Console showing tinytex is_tinytex returns TRUE" width="85%"}
+
+::: {.callout-note title="Windows and macOS differences"}
+- **Windows:** TinyTeX is installed in the current user's folder, so administrator access is not normally required.
+- **macOS:** TinyTeX is installed in `~/Library/TinyTeX`. macOS may ask for your password while setting it up. Knitting will still work if you decline that prompt.
+- **Existing LaTeX installation:** if you already use MiKTeX on Windows or MacTeX on macOS, you do not need TinyTeX. `install_tinytex()` will detect it and ask before proceeding.
+:::
+
+## Create and knit your first R Markdown file
+
+1. Choose **File → New File → R Markdown**.
+2. Enter a title and author name.
+3. Select **PDF** as the output format and click **OK**.
+4. Save the new `.Rmd` file in a new project or working folder.
+5. Click **Knit**, or press **Ctrl+Shift+K** on Windows or **Cmd+Shift+K** on macOS.
+
+The first knit may take longer because TinyTeX downloads LaTeX packages as they are needed. Keep an internet connection until it finishes. The PDF will be saved beside the `.Rmd` file.
+
+![Create a new R Markdown document from the RStudio File menu.](images/rstudio-new-rmarkdown.png){fig-alt="RStudio File menu showing R Markdown selected" width="70%"}
+
+![Select Document and PDF, then enter the title and author name.](images/rmarkdown-pdf-dialog.png){fig-alt="RStudio New R Markdown dialog with PDF selected" width="70%"}
+
+![Use the Knit button to render the R Markdown document to PDF.](images/rstudio-knit-button.png){fig-alt="RStudio editor toolbar with the Knit button highlighted" width="85%"}
+
+![The knitted PDF contains the report text and output from the R code.](images/rmarkdown-knitted-output.png){fig-alt="Example two-page knitted R Markdown PDF with text and a plot" width="85%"}
+
+An R Markdown document contains:
+
+1. A YAML header between `---` lines.
+2. Markdown text for headings and paragraphs.
+3. R code chunks that run when the document is knitted.
+
+```yaml
+---
+title: "My first report"
+author: "Your Name"
+output: pdf_document
+---
+```
+
+````r
+```{r}
+x <- rnorm(100)
+mean(x)
+```
+````
+
+Use **Visual** to edit in a word-processor-style view, or **Source** to view and edit the raw Markdown. In RStudio:
+
+| Action | Windows | macOS |
+|---|---|---|
+| Knit document | Ctrl+Shift+K | Cmd+Shift+K |
+| Insert a code chunk | Ctrl+Alt+I | Cmd+Option+I |
+| Run current chunk | Ctrl+Shift+Enter | Cmd+Shift+Return |
+| Run current line | Ctrl+Enter | Cmd+Return |
+
+If someone gives you an R Markdown file, open it with **File → Open File**, or press **Ctrl+O** on Windows or **Cmd+O** on macOS. Double-clicking an `.Rmd` may open it in another application. To make RStudio the default:
+
+- **Windows:** right-click the file, choose **Open with → Choose another app**, select RStudio and choose **Always**.
+- **macOS:** right-click the file, choose **Get Info**, set **Open with** to RStudio and click **Change All**.
+
+::: {.callout-important title="Knitting starts from scratch"}
+When you knit, R runs the whole document in a fresh session. Objects typed into the Console are not available in it. Everything the document uses — loaded data, variables and loaded packages — must be created or loaded in code inside the `.Rmd`.
+:::
+
+# Troubleshooting
+
+- **Mac installer refuses to run:** you may have downloaded R for the wrong Mac architecture or your macOS is too old. Check your chip and macOS version, then download the matching installer.
+- **macOS blocks RStudio:** open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+- **Package installation asks whether to compile from source:** enter `no`. Prebuilt packages are usually easier and work better for course use.
+- **Windows asks to use a personal library:** answer **Yes**. Packages can then be saved in your user folder.
+- **Rtools warning on Windows:** Rtools is only needed to build source packages, so it can be ignored for these instructions.
+- **A package disappears after updating R:** move to a new minor R version and reinstall your packages.
+- **Knitting reports “No LaTeX installation detected”:** run the TinyTeX installation steps again, then fully close and reopen RStudio.
+- **Knitting reports a missing `.sty` file:** update TinyTeX with `tinytex::tlmgr_update()` and knit again. If the problem remains, run `tinytex::reinstall_tinytex()`.
+- **TinyTeX reports “Remote repository is newer than local”:** reinstall it with `tinytex::reinstall_tinytex()`.
+- **Knitting stops with “Quitting from lines ...”:** inspect the code chunk at those lines. The most common cause is an object that only exists in the Console rather than in a chunk.
+
+# Cheatsheets
+
+These PDF cheatsheets provide quick reference for RStudio and R Markdown:
+
+- [RStudio Cheat Sheet](Cheatsheets/R%20Studio%20Cheat%20Sheet.pdf)
+- [R Markdown Cheat Sheet](Cheatsheets/RMarkdown.pdf)
+
+![](Cheatsheets/R%20Studio%20Cheat%20Sheet.pdf){fig-alt="RStudio cheat sheet" width="90%" height="500"}
+
+![](Cheatsheets/RMarkdown.pdf){fig-alt="R Markdown cheat sheet" width="90%" height="500"}

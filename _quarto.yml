@@ -121,7 +121,7 @@ website:
         - href: index.qmd
           text: Home
         - href: about.qmd
-          text: Using R
+          text: Downloading R
         - href: cheatsheets.qmd
           text: Cheatsheets
         - href: Data/Raw data.qmd
