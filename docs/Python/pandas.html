@@ -309,7 +309,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../about.html"> 
-<span class="menu-text">Using R</span></a>
+<span class="menu-text">Downloading R</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../cheatsheets.html"> 
@@ -1041,23 +1041,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>cars <span class="op">=</span> pd.DataFrame({</span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">"name"</span>: [<span class="st">"Mini"</span>, <span class="st">"Golf"</span>, <span class="st">"Polo"</span>, <span class="st">"Civic"</span>, <span class="st">"Jazz"</span>, <span class="st">"Corolla"</span>],</span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    <span class="st">"brand"</span>: [<span class="st">"BMW"</span>, <span class="st">"VW"</span>, <span class="st">"VW"</span>, <span class="st">"Honda"</span>, <span class="st">"Honda"</span>, <span class="st">"Toyota"</span>],</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="st">"speed"</span>: [<span class="dv">110</span>, <span class="dv">130</span>, <span class="dv">105</span>, <span class="dv">125</span>, <span class="dv">100</span>, <span class="dv">120</span>],</span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="st">"doors"</span>: [<span class="dv">3</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">4</span>],</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">"name"</span>: [<span class="st">"Mini"</span>, <span class="st">"Golf"</span>, <span class="st">"Polo"</span>, <span class="st">"Civic"</span>, <span class="st">"Jazz"</span>, <span class="st">"Corolla"</span>, <span class="st">"Impala"</span>],</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    <span class="st">"brand"</span>: [<span class="st">"BMW"</span>, <span class="st">"VW"</span>, <span class="st">"VW"</span>, <span class="st">"Honda"</span>, <span class="st">"Honda"</span>, <span class="st">"Toyota"</span>, <span class="st">"Chevrolet"</span>],</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="st">"speed"</span>: [<span class="dv">110</span>, <span class="dv">130</span>, <span class="dv">105</span>, <span class="dv">125</span>, <span class="dv">100</span>, <span class="dv">120</span>, <span class="dv">115</span>],</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="st">"doors"</span>: [<span class="dv">3</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">4</span>, <span class="dv">4</span>],</span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>})</span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>cars</span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>      name   brand  speed  doors
-0     Mini     BMW    110      3
-1     Golf      VW    130      5
-2     Polo      VW    105      5
-3    Civic   Honda    125      5
-4     Jazz   Honda    100      5
-5  Corolla  Toyota    120      4</code></pre>
+<pre><code>      name      brand  speed  doors
+0     Mini        BMW    110      3
+1     Golf         VW    130      5
+2     Polo         VW    105      5
+3    Civic      Honda    125      5
+4     Jazz      Honda    100      5
+5  Corolla     Toyota    120      4
+6   Impala  Chevrolet    115      4</code></pre>
 </div>
 </div>
 <p>For contrast, here is the same table built in base R. It should feel very familiar:</p>
@@ -1066,23 +1067,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>cars <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">name  =</span> <span class="fu">c</span>(<span class="st">"Mini"</span>, <span class="st">"Golf"</span>, <span class="st">"Polo"</span>, <span class="st">"Civic"</span>, <span class="st">"Jazz"</span>, <span class="st">"Corolla"</span>),</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">brand =</span> <span class="fu">c</span>(<span class="st">"BMW"</span>, <span class="st">"VW"</span>, <span class="st">"VW"</span>, <span class="st">"Honda"</span>, <span class="st">"Honda"</span>, <span class="st">"Toyota"</span>),</span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">speed =</span> <span class="fu">c</span>(<span class="dv">110</span>, <span class="dv">130</span>, <span class="dv">105</span>, <span class="dv">125</span>, <span class="dv">100</span>, <span class="dv">120</span>),</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">doors =</span> <span class="fu">c</span>(<span class="dv">3</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">4</span>)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">name  =</span> <span class="fu">c</span>(<span class="st">"Mini"</span>, <span class="st">"Golf"</span>, <span class="st">"Polo"</span>, <span class="st">"Civic"</span>, <span class="st">"Jazz"</span>, <span class="st">"Corolla"</span>, <span class="st">"Impala"</span>),</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">brand =</span> <span class="fu">c</span>(<span class="st">"BMW"</span>, <span class="st">"VW"</span>, <span class="st">"VW"</span>, <span class="st">"Honda"</span>, <span class="st">"Honda"</span>, <span class="st">"Toyota"</span>, <span class="st">"Chevrolet"</span>),</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">speed =</span> <span class="fu">c</span>(<span class="dv">110</span>, <span class="dv">130</span>, <span class="dv">105</span>, <span class="dv">125</span>, <span class="dv">100</span>, <span class="dv">120</span>, <span class="dv">115</span>),</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">doors =</span> <span class="fu">c</span>(<span class="dv">3</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">4</span>, <span class="dv">4</span>)</span>
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>)</span>
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>cars</span>
 <span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>     name  brand speed doors
-1    Mini    BMW   110     3
-2    Golf     VW   130     5
-3    Polo     VW   105     5
-4   Civic  Honda   125     5
-5    Jazz  Honda   100     5
-6 Corolla Toyota   120     4</code></pre>
+<pre><code>     name     brand speed doors
+1    Mini       BMW   110     3
+2    Golf        VW   130     5
+3    Polo        VW   105     5
+4   Civic     Honda   125     5
+5    Jazz     Honda   100     5
+6 Corolla    Toyota   120     4
+7  Impala Chevrolet   115     4</code></pre>
 </div>
 </div>
 <p>The two are conceptually identical: named columns of equal length, each with its own type.</p>
@@ -1114,7 +1116,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>(6, 4)</code></pre>
+<pre><code>(7, 4)</code></pre>
 </div>
 </div>
 <div class="cell">
@@ -1151,15 +1153,15 @@ dtype: object</code></pre>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>           speed    doors
-count    6.00000  6.00000
-mean   115.00000  4.50000
-std     11.83216  0.83666
-min    100.00000  3.00000
-25%    106.25000  4.25000
-50%    115.00000  5.00000
-75%    123.75000  5.00000
-max    130.00000  5.00000</code></pre>
+<pre><code>            speed     doors
+count    7.000000  7.000000
+mean   115.000000  4.428571
+std     10.801234  0.786796
+min    100.000000  3.000000
+25%    107.500000  4.000000
+50%    115.000000  5.000000
+75%    122.500000  5.000000
+max    130.000000  5.000000</code></pre>
 </div>
 </div>
 <p>Note that <code>describe()</code> by default only summarises the numeric columns (<code>speed</code> and <code>doors</code>), which is usually what you want.</p>
@@ -1182,6 +1184,7 @@ max    130.00000  5.00000</code></pre>
 3    125
 4    100
 5    120
+6    115
 Name: speed, dtype: int64</code></pre>
 </div>
 </div>
@@ -1199,7 +1202,8 @@ Name: speed, dtype: int64</code></pre>
 2     Polo    105
 3    Civic    125
 4     Jazz    100
-5  Corolla    120</code></pre>
+5  Corolla    120
+6   Impala    115</code></pre>
 </div>
 </div>
 <p>The double brackets <code>[[ ]]</code> are easy to remember if you think of the inner <code>[ ]</code> as building a Python <em>list</em> of column names.</p>
@@ -1306,13 +1310,14 @@ Name: 0, dtype: object</code></pre>
 <span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>      name   brand  speed  doors  kph_to_mph
-0     Mini     BMW    110      3      68.310
-1     Golf      VW    130      5      80.730
-2     Polo      VW    105      5      65.205
-3    Civic   Honda    125      5      77.625
-4     Jazz   Honda    100      5      62.100
-5  Corolla  Toyota    120      4      74.520</code></pre>
+<pre><code>      name      brand  speed  doors  kph_to_mph
+0     Mini        BMW    110      3      68.310
+1     Golf         VW    130      5      80.730
+2     Polo         VW    105      5      65.205
+3    Civic      Honda    125      5      77.625
+4     Jazz      Honda    100      5      62.100
+5  Corolla     Toyota    120      4      74.520
+6   Impala  Chevrolet    115      4      71.415</code></pre>
 </div>
 </div>
 <p>If you prefer a non-mutating, pipe-friendly style (closer to dplyr’s <code>mutate()</code>, which returns a new data frame), use <code>assign()</code>, which returns a <strong>new</strong> DataFrame:</p>
@@ -1324,13 +1329,14 @@ Name: 0, dtype: object</code></pre>
 <span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>      name   brand  speed  doors  kph_to_mph   fast
-0     Mini     BMW    110      3      68.310  False
-1     Golf      VW    130      5      80.730   True
-2     Polo      VW    105      5      65.205  False
-3    Civic   Honda    125      5      77.625   True
-4     Jazz   Honda    100      5      62.100  False
-5  Corolla  Toyota    120      4      74.520   True</code></pre>
+<pre><code>      name      brand  speed  doors  kph_to_mph   fast
+0     Mini        BMW    110      3      68.310  False
+1     Golf         VW    130      5      80.730   True
+2     Polo         VW    105      5      65.205  False
+3    Civic      Honda    125      5      77.625   True
+4     Jazz      Honda    100      5      62.100  False
+5  Corolla     Toyota    120      4      74.520   True
+6   Impala  Chevrolet    115      4      71.415  False</code></pre>
 </div>
 </div>
 <p>In dplyr you would write <code>cars |&gt; mutate(fast = speed &gt; 115)</code>.</p>
@@ -1346,13 +1352,14 @@ Name: 0, dtype: object</code></pre>
 <span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>      name   brand  speed  doors  kph_to_mph
-1     Golf      VW    130      5      80.730
-3    Civic   Honda    125      5      77.625
-5  Corolla  Toyota    120      4      74.520
-0     Mini     BMW    110      3      68.310
-2     Polo      VW    105      5      65.205
-4     Jazz   Honda    100      5      62.100</code></pre>
+<pre><code>      name      brand  speed  doors  kph_to_mph
+1     Golf         VW    130      5      80.730
+3    Civic      Honda    125      5      77.625
+5  Corolla     Toyota    120      4      74.520
+6   Impala  Chevrolet    115      4      71.415
+0     Mini        BMW    110      3      68.310
+2     Polo         VW    105      5      65.205
+4     Jazz      Honda    100      5      62.100</code></pre>
 </div>
 </div>
 <p>The dplyr equivalent would be <code>cars |&gt; arrange(desc(speed))</code>.</p>
@@ -1369,10 +1376,11 @@ Name: 0, dtype: object</code></pre>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>brand
-BMW       110.0
-Honda     112.5
-Toyota    120.0
-VW        117.5
+BMW          110.0
+Chevrolet    115.0
+Honda        112.5
+Toyota       120.0
+VW           117.5
 Name: speed, dtype: float64</code></pre>
 </div>
 </div>
@@ -1386,11 +1394,12 @@ Name: speed, dtype: float64</code></pre>
 <span id="cb37-4"><a href="#cb37-4" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>   brand speed
-1    BMW 110.0
-2  Honda 112.5
-3 Toyota 120.0
-4     VW 117.5</code></pre>
+<pre><code>      brand speed
+1       BMW 110.0
+2 Chevrolet 115.0
+3     Honda 112.5
+4    Toyota 120.0
+5        VW 117.5</code></pre>
 </div>
 </div>
 <p>For several summaries at once, use <code>.agg(...)</code>, just as you would list several expressions inside <code>summarise()</code>:</p>
@@ -1405,12 +1414,13 @@ Name: speed, dtype: float64</code></pre>
 <span id="cb39-6"><a href="#cb39-6" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>        mean_speed  n_cars
-brand                     
-BMW          110.0       1
-Honda        112.5       2
-Toyota       120.0       1
-VW           117.5       2</code></pre>
+<pre><code>           mean_speed  n_cars
+brand                        
+BMW             110.0       1
+Chevrolet       115.0       1
+Honda           112.5       2
+Toyota          120.0       1
+VW              117.5       2</code></pre>
 </div>
 </div>
 <p>The <code>("speed", "mean")</code> syntax names the output column <code>mean_speed</code> and says “take the <code>speed</code> column and apply <code>mean</code>” — closely mirroring <code>summarise(mean_speed = mean(speed), n_cars = n())</code>.</p>
@@ -1493,11 +1503,12 @@ VW           117.5       2</code></pre>
 <span id="cb41-9"><a href="#cb41-9" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>    brand  mean_speed
-2  Toyota       120.0
-3      VW       117.5
-1   Honda       112.5
-0     BMW       110.0</code></pre>
+<pre><code>       brand  mean_speed
+3     Toyota       120.0
+4         VW       117.5
+1  Chevrolet       115.0
+2      Honda       112.5
+0        BMW       110.0</code></pre>
 </div>
 </div>
 <p>Reading top to bottom, this is <code>cars |&gt; group_by(brand) |&gt; summarise(...) |&gt; arrange(desc(mean_speed))</code>.</p>
@@ -2013,10 +2024,10 @@ VW           117.5       2</code></pre>
 <span id="cb43-35"><a href="#cb43-35" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb43-36"><a href="#cb43-36" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb43-37"><a href="#cb43-37" aria-hidden="true" tabindex="-1"></a>cars <span class="op">=</span> pd.DataFrame({</span>
-<span id="cb43-38"><a href="#cb43-38" aria-hidden="true" tabindex="-1"></a>    <span class="st">"name"</span>: [<span class="st">"Mini"</span>, <span class="st">"Golf"</span>, <span class="st">"Polo"</span>, <span class="st">"Civic"</span>, <span class="st">"Jazz"</span>, <span class="st">"Corolla"</span>],</span>
-<span id="cb43-39"><a href="#cb43-39" aria-hidden="true" tabindex="-1"></a>    <span class="st">"brand"</span>: [<span class="st">"BMW"</span>, <span class="st">"VW"</span>, <span class="st">"VW"</span>, <span class="st">"Honda"</span>, <span class="st">"Honda"</span>, <span class="st">"Toyota"</span>],</span>
-<span id="cb43-40"><a href="#cb43-40" aria-hidden="true" tabindex="-1"></a>    <span class="st">"speed"</span>: [<span class="dv">110</span>, <span class="dv">130</span>, <span class="dv">105</span>, <span class="dv">125</span>, <span class="dv">100</span>, <span class="dv">120</span>],</span>
-<span id="cb43-41"><a href="#cb43-41" aria-hidden="true" tabindex="-1"></a>    <span class="st">"doors"</span>: [<span class="dv">3</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">4</span>],</span>
+<span id="cb43-38"><a href="#cb43-38" aria-hidden="true" tabindex="-1"></a>    <span class="st">"name"</span>: [<span class="st">"Mini"</span>, <span class="st">"Golf"</span>, <span class="st">"Polo"</span>, <span class="st">"Civic"</span>, <span class="st">"Jazz"</span>, <span class="st">"Corolla"</span>, <span class="st">"Impala"</span>],</span>
+<span id="cb43-39"><a href="#cb43-39" aria-hidden="true" tabindex="-1"></a>    <span class="st">"brand"</span>: [<span class="st">"BMW"</span>, <span class="st">"VW"</span>, <span class="st">"VW"</span>, <span class="st">"Honda"</span>, <span class="st">"Honda"</span>, <span class="st">"Toyota"</span>, <span class="st">"Chevrolet"</span>],</span>
+<span id="cb43-40"><a href="#cb43-40" aria-hidden="true" tabindex="-1"></a>    <span class="st">"speed"</span>: [<span class="dv">110</span>, <span class="dv">130</span>, <span class="dv">105</span>, <span class="dv">125</span>, <span class="dv">100</span>, <span class="dv">120</span>, <span class="dv">115</span>],</span>
+<span id="cb43-41"><a href="#cb43-41" aria-hidden="true" tabindex="-1"></a>    <span class="st">"doors"</span>: [<span class="dv">3</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">4</span>, <span class="dv">4</span>],</span>
 <span id="cb43-42"><a href="#cb43-42" aria-hidden="true" tabindex="-1"></a>})</span>
 <span id="cb43-43"><a href="#cb43-43" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb43-44"><a href="#cb43-44" aria-hidden="true" tabindex="-1"></a>cars</span>
@@ -2026,10 +2037,10 @@ VW           117.5       2</code></pre>
 <span id="cb43-48"><a href="#cb43-48" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb43-51"><a href="#cb43-51" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
 <span id="cb43-52"><a href="#cb43-52" aria-hidden="true" tabindex="-1"></a>cars <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb43-53"><a href="#cb43-53" aria-hidden="true" tabindex="-1"></a>  <span class="at">name  =</span> <span class="fu">c</span>(<span class="st">"Mini"</span>, <span class="st">"Golf"</span>, <span class="st">"Polo"</span>, <span class="st">"Civic"</span>, <span class="st">"Jazz"</span>, <span class="st">"Corolla"</span>),</span>
-<span id="cb43-54"><a href="#cb43-54" aria-hidden="true" tabindex="-1"></a>  <span class="at">brand =</span> <span class="fu">c</span>(<span class="st">"BMW"</span>, <span class="st">"VW"</span>, <span class="st">"VW"</span>, <span class="st">"Honda"</span>, <span class="st">"Honda"</span>, <span class="st">"Toyota"</span>),</span>
-<span id="cb43-55"><a href="#cb43-55" aria-hidden="true" tabindex="-1"></a>  <span class="at">speed =</span> <span class="fu">c</span>(<span class="dv">110</span>, <span class="dv">130</span>, <span class="dv">105</span>, <span class="dv">125</span>, <span class="dv">100</span>, <span class="dv">120</span>),</span>
-<span id="cb43-56"><a href="#cb43-56" aria-hidden="true" tabindex="-1"></a>  <span class="at">doors =</span> <span class="fu">c</span>(<span class="dv">3</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">4</span>)</span>
+<span id="cb43-53"><a href="#cb43-53" aria-hidden="true" tabindex="-1"></a>  <span class="at">name  =</span> <span class="fu">c</span>(<span class="st">"Mini"</span>, <span class="st">"Golf"</span>, <span class="st">"Polo"</span>, <span class="st">"Civic"</span>, <span class="st">"Jazz"</span>, <span class="st">"Corolla"</span>, <span class="st">"Impala"</span>),</span>
+<span id="cb43-54"><a href="#cb43-54" aria-hidden="true" tabindex="-1"></a>  <span class="at">brand =</span> <span class="fu">c</span>(<span class="st">"BMW"</span>, <span class="st">"VW"</span>, <span class="st">"VW"</span>, <span class="st">"Honda"</span>, <span class="st">"Honda"</span>, <span class="st">"Toyota"</span>, <span class="st">"Chevrolet"</span>),</span>
+<span id="cb43-55"><a href="#cb43-55" aria-hidden="true" tabindex="-1"></a>  <span class="at">speed =</span> <span class="fu">c</span>(<span class="dv">110</span>, <span class="dv">130</span>, <span class="dv">105</span>, <span class="dv">125</span>, <span class="dv">100</span>, <span class="dv">120</span>, <span class="dv">115</span>),</span>
+<span id="cb43-56"><a href="#cb43-56" aria-hidden="true" tabindex="-1"></a>  <span class="at">doors =</span> <span class="fu">c</span>(<span class="dv">3</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">4</span>, <span class="dv">4</span>)</span>
 <span id="cb43-57"><a href="#cb43-57" aria-hidden="true" tabindex="-1"></a>)</span>
 <span id="cb43-58"><a href="#cb43-58" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb43-59"><a href="#cb43-59" aria-hidden="true" tabindex="-1"></a>cars</span>

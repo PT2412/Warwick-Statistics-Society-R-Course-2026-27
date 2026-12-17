@@ -33,10 +33,10 @@ import pandas as pd
 import numpy as np
 
 cars = pd.DataFrame({
-    "name": ["Mini", "Golf", "Polo", "Civic", "Jazz", "Corolla"],
-    "brand": ["BMW", "VW", "VW", "Honda", "Honda", "Toyota"],
-    "speed": [110, 130, 105, 125, 100, 120],
-    "doors": [3, 5, 5, 5, 5, 4],
+    "name": ["Mini", "Golf", "Polo", "Civic", "Jazz", "Corolla", "Impala"],
+    "brand": ["BMW", "VW", "VW", "Honda", "Honda", "Toyota", "Chevrolet"],
+    "speed": [110, 130, 105, 125, 100, 120, 115],
+    "doors": [3, 5, 5, 5, 5, 4, 4],
 })
 
 cars
@@ -46,10 +46,10 @@ For contrast, here is the same table built in base R. It should feel very famili
 
 ```{r}
 cars <- data.frame(
-  name  = c("Mini", "Golf", "Polo", "Civic", "Jazz", "Corolla"),
-  brand = c("BMW", "VW", "VW", "Honda", "Honda", "Toyota"),
-  speed = c(110, 130, 105, 125, 100, 120),
-  doors = c(3, 5, 5, 5, 5, 4)
+  name  = c("Mini", "Golf", "Polo", "Civic", "Jazz", "Corolla", "Impala"),
+  brand = c("BMW", "VW", "VW", "Honda", "Honda", "Toyota", "Chevrolet"),
+  speed = c(110, 130, 105, 125, 100, 120, 115),
+  doors = c(3, 5, 5, 5, 5, 4, 4)
 )
 
 cars

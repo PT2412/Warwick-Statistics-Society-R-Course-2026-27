@@ -309,7 +309,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../about.html"> 
-<span class="menu-text">Using R</span></a>
+<span class="menu-text">Downloading R</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../cheatsheets.html"> 
@@ -1054,7 +1054,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>   user  system elapsed 
-   8.23    0.21    8.43 </code></pre>
+   8.39    0.24    8.69 </code></pre>
 </div>
 </div>
 <p>Using vectorisation:</p>
@@ -1070,7 +1070,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>   user  system elapsed 
-   0.17    0.11    0.26 </code></pre>
+   0.19    0.14    0.33 </code></pre>
 </div>
 </div>
 <p>The vectorised version is shorter, easier to read, and typically much faster <strong>for large data</strong>. Remember that for small vectors, the difference may not be noticeable, but as the size of the data grows, the performance benefits of vectorisation become more pronounced. In this case we save approx. 8 seconds but with even larger datasets, the improvement becomes more significant.</p>
@@ -1120,9 +1120,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>   user  system elapsed 
-   0.23    0.34    0.56 
+   0.28    0.39    0.68 
    user  system elapsed 
-   0.00    0.00    0.02 </code></pre>
+      0       0       0 </code></pre>
 </div>
 </div>
 <p>Even at only 20,000 elements the difference is dramatic, and the gap widens quadratically as <code>n</code> grows. The same warning applies to <code>rbind()</code>-ing rows onto a data frame inside a loop — build a list and combine once at the end instead.</p>
@@ -1161,13 +1161,13 @@ Tip
 <pre><code>[1]  1  4  9 16 25
 [1]  1  4  9 16 25
 [[1]]
-[1] -1.325943
+[1] 0.09103721
 
 [[2]]
-[1] -1.5595672  0.2520132
+[1] -0.04433218  0.01635544
 
 [[3]]
-[1] -0.5166065  1.5672561  1.5465859</code></pre>
+[1] -1.5538447 -1.2846947  0.2357668</code></pre>
 </div>
 </div>
 <p>Use <code>vapply()</code> in production-style code: by stating the expected output type you catch errors early and avoid the surprises <code>sapply()</code> can produce when it cannot simplify the result.</p>
@@ -1190,9 +1190,9 @@ Tip
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>   user  system elapsed 
-   0.00    0.00    0.01 
+      0       0       0 
    user  system elapsed 
-      0       0       0 </code></pre>
+   0.00    0.00    0.01 </code></pre>
 </div>
 </div>
 <p><code>rowSums()</code>, <code>colMeans()</code>, <code>cumsum()</code>, <code>tabulate()</code>, and <code>which.max()</code> are all examples of purpose-built functions that run almost entirely in C. Reaching for the specialised tool is usually both faster and clearer than assembling the same result yourself.</p>
@@ -1281,7 +1281,7 @@ Note
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>   user  system elapsed 
-   0.25    0.03    0.28 </code></pre>
+   0.22    0.04    0.27 </code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-warning callout-titled">
